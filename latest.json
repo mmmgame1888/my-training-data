@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-11-29T15:09:53.409547+00:00",
+        "updated_at": "2026-11-29T22:29:33.180368+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-11-29T15:10:00.347898+00:00",
+        "updated_at": "2026-11-29T22:29:38.717410+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-11-29T15:10:00.349798+00:00",
+        "updated_at": "2026-11-29T22:29:38.721221+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-11-29T15:09:48.621090+00:00",
+        "updated_at": "2026-11-29T22:29:27.069123+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-11-29T15:09:53.409317+00:00",
+        "updated_at": "2026-11-29T22:29:33.180032+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-11-29T15:10:00.360798+00:00",
+        "updated_at": "2026-11-29T22:29:38.736221+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-11-29T15:09:53.410111+00:00",
+        "updated_at": "2026-11-29T22:29:33.181071+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -139,10 +139,36 @@
         "managed_count": 0
       }
     ],
-    "rides": [],
-    "rides_total": 0,
+    "rides": [
+      {
+        "event_id": 162192204,
+        "name": "1hr zone 2",
+        "path": "routes.json",
+        "json_path": null,
+        "departure_assumed": false,
+        "departure_display": "2026-12-04 06:00 NZDT+1300",
+        "start_time_status": "provided",
+        "has_route": false,
+        "route_status": "absent",
+        "climbs_present": false,
+        "climb_count": null,
+        "weather": {
+          "status": "missing",
+          "tier": null,
+          "fetched_at": null,
+          "expires_at": null,
+          "summary": null,
+          "reason": "no_route"
+        },
+        "map": {
+          "present": false,
+          "reason": "weather_missing"
+        }
+      }
+    ],
+    "rides_total": 1,
     "rides_omitted": 0,
-    "rides_without_route_beyond_horizon": 0,
+    "rides_without_route_beyond_horizon": 41,
     "managed_files": [
       "ftp_history.json",
       "history.json",
@@ -206,7 +232,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T15:09:58.637247",
+    "last_updated": "2026-11-29T22:29:37.814350",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -239,32 +265,32 @@
   "alerts": [
     {
       "metric": "recovery_index",
-      "value": 0.62,
-      "severity": "warning",
-      "threshold": 0.7,
-      "context": "RI 0.62 < 0.7 for 2+ consecutive days (yesterday 0.39). Monitor \u2014 if persists 3+ days, deload review required.",
-      "persistence_days": 2,
+      "value": 0.58,
+      "severity": "alarm",
+      "threshold": 0.6,
+      "context": "RI 0.58 < 0.6. Immediate deload required.",
+      "persistence_days": null,
       "tier": 1
     },
     {
       "metric": "hrv",
-      "value": 21.2,
+      "value": 19.6,
       "severity": "warning",
-      "threshold": "\u2193>20% vs baseline (32.6)",
-      "context": "HRV 21.2 is 34.9% below baseline. Monitor \u2014 alarm if persists >2 days.",
+      "threshold": "\u2193>20% vs baseline (32.3)",
+      "context": "HRV 19.6 is 39.5% below baseline. Monitor \u2014 alarm if persists >2 days.",
       "persistence_days": 2,
       "tier": 1
     }
   ],
   "readiness_decision": {
     "recommendation": "skip",
-    "priority": 1,
+    "priority": 0,
     "signals": {
       "hrv": {
         "status": "red",
-        "value": 21.2,
-        "baseline_7d": 32.6,
-        "delta_pct": -34.9
+        "value": 19.6,
+        "baseline_7d": 32.3,
+        "delta_pct": -39.5
       },
       "rhr": {
         "status": "green",
@@ -285,15 +311,15 @@
         "current_day_load_included": false
       },
       "ri": {
-        "status": "amber",
-        "value": 0.62,
-        "value_yesterday": 0.39
+        "status": "red",
+        "value": 0.58,
+        "value_yesterday": 0.4
       }
     },
     "signal_summary": {
       "green": 3,
-      "amber": 1,
-      "red": 1,
+      "amber": 0,
+      "red": 2,
       "unavailable": 0
     },
     "phase_context": {
@@ -304,10 +330,9 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P1 acute overload. RI 0.62 < 0.7 with persistent alerts: recovery_index, hrv.",
+    "reason": "P0 safety stop. RI 0.58 < 0.6; tier-1 alarms: recovery_index.",
     "alarm_refs": [
-      "recovery_index",
-      "hrv"
+      "recovery_index"
     ]
   },
   "sleep_context": {
@@ -318,7 +343,7 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-11-29T15:09:52.304494+00:00",
+    "source_updated_at": "2026-11-29T22:29:32.421599+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
     "reason": "current_date_mismatch",
@@ -553,7 +578,7 @@
         }
       },
       "resting_hr": 59,
-      "hrv": 21.21,
+      "hrv": 19.55294,
       "sleep_quality": null,
       "sleep_hours": 7.22,
       "sleep_formatted": "7h13m",
@@ -586,13 +611,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": 0.62,
-    "recovery_index_yesterday": 0.39,
-    "hrv_baseline_7d": 32.6,
+    "recovery_index": 0.58,
+    "recovery_index_yesterday": 0.4,
+    "hrv_baseline_7d": 32.3,
     "rhr_baseline_7d": 56.4,
-    "hrv_baseline_28d": 30.6,
+    "hrv_baseline_28d": 30.5,
     "rhr_baseline_28d": 57.3,
-    "latest_hrv": 21.21,
+    "latest_hrv": 19.55294,
     "latest_rhr": 59,
     "acwr": 0.98,
     "acwr_interpretation": "optimal",
@@ -658,7 +683,7 @@
     "multi_sport_detected": false,
     "strain": 252.0,
     "stress_tolerance": 4.4,
-    "load_recovery_ratio": 7.1,
+    "load_recovery_ratio": 7.6,
     "tss_7d_total": 442.0,
     "tss_28d_total": 1812.0,
     "zone_distribution_7d": {
@@ -1473,12 +1498,14 @@
               "status": "complete"
             },
             "next_week": {
-              "sessions": 0,
-              "known_tss": 0,
+              "sessions": 4,
+              "known_tss": 140,
               "missing_tss": 0,
-              "unknown_intensity": 0,
+              "unknown_intensity": 4,
               "same_day_unresolved": 0,
-              "excluded_sports": [],
+              "excluded_sports": [
+                "e_cycling"
+              ],
               "status": "complete"
             },
             "completed_events_excluded": 0,
@@ -1517,7 +1544,7 @@
             ]
           },
           "planned_tss_delta": null,
-          "next_week_tss_delta": null,
+          "next_week_tss_delta": 0.33,
           "monotony_trend": "normal",
           "selection_config": {
             "main_sports": [],
@@ -1537,9 +1564,9 @@
           "current_week_hard_days_completed": 1,
           "current_week_hard_days_total": 1,
           "race_proximity": null,
-          "next_week_load": null,
+          "next_week_load": 0.44,
           "plan_coverage_current_week": 0.0,
-          "plan_coverage_next_week": 0.0,
+          "plan_coverage_next_week": 0.57,
           "load_evidence": {
             "calendar_status": "available",
             "sport_scope": "cycling",
@@ -1554,10 +1581,10 @@
               "same_day_unresolved": 0
             },
             "next_week": {
-              "sessions": 0,
-              "known_tss": 0,
+              "sessions": 4,
+              "known_tss": 200,
               "missing_tss": 0,
-              "unknown_intensity": 0,
+              "unknown_intensity": 4,
               "same_day_unresolved": 0
             },
             "completed_events_excluded": 0,
@@ -1637,7 +1664,7 @@
     "p_max": 1114,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T15:09:57.292967",
+    "calculation_timestamp": "2026-11-29T22:29:36.821942",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -12493,7 +12520,7 @@
         "weight": null
       },
       "resting_hr": 59,
-      "hrv_rmssd": 21.21,
+      "hrv_rmssd": 19.55294,
       "hrv_sdnn": null,
       "sleep_hours": 7.22,
       "sleep_formatted": "7h13m",
@@ -12529,13 +12556,453 @@
       "readiness": null
     }
   ],
-  "planned_workouts": [],
+  "planned_workouts": [
+    {
+      "id": 162203870,
+      "date": "2026-11-29",
+      "name": "TY27",
+      "type": "SEASON_START",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time_status": "midnight_treated_as_unset",
+      "description": ""
+    },
+    {
+      "id": 162191926,
+      "date": "2026-12-02",
+      "name": "E-Bike Ride",
+      "type": "WORKOUT",
+      "sport_type": "EBikeRide",
+      "planned_tss": 30,
+      "duration_hours": 0.71,
+      "duration_formatted": "42m19s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description": ""
+    },
+    {
+      "id": 162191964,
+      "date": "2026-12-02",
+      "name": "E-Bike Ride",
+      "type": "WORKOUT",
+      "sport_type": "EBikeRide",
+      "planned_tss": 30,
+      "duration_hours": 0.71,
+      "duration_formatted": "42m19s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description": ""
+    },
+    {
+      "id": 162192204,
+      "date": "2026-12-04",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true,
+      "description": "- 1m 50%\n- 1m 55%\n- 1m 60%\n- 60m 71%\n- 3m 55%"
+    },
+    {
+      "id": 162192231,
+      "date": "2026-12-06",
+      "name": "Botany Bunch",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 86,
+      "duration_hours": 1.94,
+      "duration_formatted": "1h56m10s",
+      "workout_summary": "43m58s [target not shown] | 1m43s [target not shown] | 12m7s [target not shown] | 1m25s [target not shown] | 24m9s [target not shown] | 16s [target not shown] | 23s [target not shown] | 11s [target not shown] | 7m6s [target not shown] | 8s [target not shown] | 6m10s [target not shown] | 10s [target not shown] | 1m31s [target not shown] | 55s [target not shown] | 15m58s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description": "- 43m58s 56%\n- 1m43s 94%\n- 12m7s 53% 68rpm\n- 85s 91%\n- 24m9s 70%\n- 16s 194%\n- 23s 88%\n- 11s 170%\n- 7m6s 66% 65rpm\n- 8s 174%\n- 6m10s 66% 67rpm\n- 10s 171%\n- 91s 77%\n- 55s 122%\n- 15m58s 58% 69rpm"
+    },
+    {
+      "id": 162192536,
+      "date": "2026-12-08",
+      "name": "E-Bike Ride",
+      "type": "WORKOUT",
+      "sport_type": "EBikeRide",
+      "planned_tss": 30,
+      "duration_hours": 0.71,
+      "duration_formatted": "42m19s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description_preview": null
+    },
+    {
+      "id": 162192550,
+      "date": "2026-12-08",
+      "name": "E-Bike Ride",
+      "type": "WORKOUT",
+      "sport_type": "EBikeRide",
+      "planned_tss": 30,
+      "duration_hours": 0.71,
+      "duration_formatted": "42m19s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description_preview": null
+    },
+    {
+      "id": 162192491,
+      "date": "2026-12-10",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162192584,
+      "date": "2026-12-13",
+      "name": "Botany Bunch",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 86,
+      "duration_hours": 1.94,
+      "duration_formatted": "1h56m10s",
+      "workout_summary": "43m58s [target not shown] | 1m43s [target not shown] | 12m7s [target not shown] | 1m25s [target not shown] | 24m9s [target not shown] | 16s [target not shown] | 23s [target not shown] | 11s [target not shown] | 7m6s [target not shown] | 8s [target not shown] | 6m10s [target not shown] | 10s [target not shown] | 1m31s [target not shown] | 55s [target not shown] | 15m58s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162192729,
+      "date": "2026-12-15",
+      "name": "1.Sweet spot intro 3x8",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 57,
+      "duration_hours": 1.07,
+      "duration_formatted": "1h4m",
+      "workout_summary": "12m [target not shown] | 3m [target not shown] | 2m [target not shown] | 3\u00d7(8m [target not shown] + 5m [target not shown]) | 8m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162195439,
+      "date": "2026-12-16",
+      "name": "E-Bike Ride",
+      "type": "WORKOUT",
+      "sport_type": "EBikeRide",
+      "planned_tss": 30,
+      "duration_hours": 0.71,
+      "duration_formatted": "42m19s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description_preview": null
+    },
+    {
+      "id": 162195457,
+      "date": "2026-12-16",
+      "name": "E-Bike Ride",
+      "type": "WORKOUT",
+      "sport_type": "EBikeRide",
+      "planned_tss": 30,
+      "duration_hours": 0.71,
+      "duration_formatted": "42m19s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "description_preview": null
+    },
+    {
+      "id": 162193127,
+      "date": "2026-12-18",
+      "name": "Rat racers",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 99,
+      "duration_hours": 1.98,
+      "duration_formatted": "1h58m41s",
+      "workout_summary": "34m34s [target not shown] | 50m [target not shown] | 5m [target not shown] | 12m [target not shown] | 30s [target not shown] | 16m37s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162195865,
+      "date": "2026-12-19",
+      "name": "Holiday",
+      "type": "HOLIDAY",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "end_date": "2026-12-21",
+      "start_time_status": "midnight_treated_as_unset",
+      "description_preview": null
+    },
+    {
+      "id": 162196112,
+      "date": "2026-12-21",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162192824,
+      "date": "2026-12-23",
+      "name": "2.Sweet spot 2x12",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 57,
+      "duration_hours": 0.98,
+      "duration_formatted": "59m",
+      "workout_summary": "12m [target not shown] | 3m [target not shown] | 2m [target not shown] | 2\u00d7(12m [target not shown] + 5m [target not shown]) | 8m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162196062,
+      "date": "2026-12-24",
+      "name": "Rat racers",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 99,
+      "duration_hours": 1.98,
+      "duration_formatted": "1h58m41s",
+      "workout_summary": "34m34s [target not shown] | 50m [target not shown] | 5m [target not shown] | 12m [target not shown] | 30s [target not shown] | 16m37s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162196494,
+      "date": "2026-12-27",
+      "name": "Botany Bunch",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 86,
+      "duration_hours": 1.94,
+      "duration_formatted": "1h56m10s",
+      "workout_summary": "43m58s [target not shown] | 1m43s [target not shown] | 12m7s [target not shown] | 1m25s [target not shown] | 24m9s [target not shown] | 16s [target not shown] | 23s [target not shown] | 11s [target not shown] | 7m6s [target not shown] | 8s [target not shown] | 6m10s [target not shown] | 10s [target not shown] | 1m31s [target not shown] | 55s [target not shown] | 15m58s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162196546,
+      "date": "2026-12-27",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162197161,
+      "date": "2026-12-28",
+      "name": "Holiday",
+      "type": "HOLIDAY",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "route_status": "absent",
+      "end_date": "2027-01-04",
+      "start_time_status": "midnight_treated_as_unset",
+      "description_preview": null
+    },
+    {
+      "id": 162197257,
+      "date": "2026-12-30",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162197271,
+      "date": "2027-01-01",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162197312,
+      "date": "2027-01-03",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162198105,
+      "date": "2027-01-05",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162196863,
+      "date": "2027-01-06",
+      "name": "3.Threshold 3x10",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 73,
+      "duration_hours": 1.17,
+      "duration_formatted": "1h10m",
+      "workout_summary": "12m [target not shown] | 3m [target not shown] | 2m [target not shown] | 3\u00d7(10m [target not shown] + 5m [target not shown]) | 8m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162197798,
+      "date": "2027-01-08",
+      "name": "Rat racers",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 99,
+      "duration_hours": 1.98,
+      "duration_formatted": "1h58m41s",
+      "workout_summary": "34m34s [target not shown] | 50m [target not shown] | 5m [target not shown] | 12m [target not shown] | 30s [target not shown] | 16m37s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    },
+    {
+      "id": 162197829,
+      "date": "2027-01-10",
+      "name": "1hr zone 2",
+      "type": "WORKOUT",
+      "sport_type": "VirtualRide",
+      "planned_tss": 54,
+      "duration_hours": 1.1,
+      "duration_formatted": "1h6m",
+      "workout_summary": "1m [target not shown] | 1m [target not shown] | 1m [target not shown] | 1h [target not shown] | 3m [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided",
+      "indoor": true
+    },
+    {
+      "id": 162197866,
+      "date": "2027-01-10",
+      "name": "Botany Bunch",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 86,
+      "duration_hours": 1.94,
+      "duration_formatted": "1h56m10s",
+      "workout_summary": "43m58s [target not shown] | 1m43s [target not shown] | 12m7s [target not shown] | 1m25s [target not shown] | 24m9s [target not shown] | 16s [target not shown] | 23s [target not shown] | 11s [target not shown] | 7m6s [target not shown] | 8s [target not shown] | 6m10s [target not shown] | 10s [target not shown] | 1m31s [target not shown] | 55s [target not shown] | 15m58s [target not shown]",
+      "has_terrain": false,
+      "route_status": "absent",
+      "start_time": "06:00",
+      "start_time_status": "provided"
+    }
+  ],
   "workout_summary_stats": {
-    "attempted": 0,
-    "success": 0,
-    "patternA": 0,
+    "attempted": 19,
+    "success": 19,
+    "patternA": 3,
     "patternB": 0,
-    "flat": 0,
+    "flat": 16,
     "bail_no_workout_doc": 0,
     "bail_no_match": 0
   },
@@ -12544,7 +13011,7 @@
     "total_training_formatted": "7h54m",
     "total_tss": 442,
     "activities_count": 6,
-    "avg_hrv": 32.6,
+    "avg_hrv": 32.3,
     "avg_resting_hr": 56.4
   },
   "race_calendar": {
@@ -12646,7 +13113,7 @@
         "start": "2026-11-23",
         "end": "2026-11-29",
         "hrv": {
-          "avg": 32.57,
+          "avg": 32.33,
           "min": 12.992,
           "max": 44.2875,
           "days": 7
@@ -12689,7 +13156,7 @@
       "ef_qualifying": 0,
       "hrrc_mean": 28.0,
       "hrrc_qualifying": 1,
-      "avg_hrv": 32.6,
+      "avg_hrv": 32.3,
       "avg_resting_hr": 56.4,
       "avg_sleep_hours": 6.87,
       "wellness_days": {
@@ -13780,7 +14247,7 @@
     "start": "2026-11-02",
     "end": "2026-11-29",
     "hrv": {
-      "avg": 30.55,
+      "avg": 30.49,
       "min": 12.992,
       "max": 44.2875,
       "days": 28
