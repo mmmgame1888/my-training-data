@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:29:34.297144",
+  "generated_at": "2026-11-30T03:58:02.442662",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -7,162 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i210087573",
-      "date": "2026-11-15",
-      "start_datetime": "2026-11-15T08:21:48",
-      "type": "Ride",
-      "name": "Morning Ride",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 7119,
-          "moving_secs": 6233,
-          "start_secs": 0,
-          "end_secs": 7119,
-          "avg_power": 106,
-          "max_power": 459,
-          "avg_hr": 109,
-          "max_hr": 131,
-          "min_hr": 78,
-          "avg_cadence": 65.57997,
-          "zone": 1,
-          "w_bal_start": 20039,
-          "w_bal_end": 19933,
-          "training_load": 49.319176
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "not_followed",
-        "plan": {
-          "event_id": "97765688",
-          "updated": "2026-11-17T04:31:30.181+00:00",
-          "name": "Botany Bunch",
-          "duration_s": 6970,
-          "duration_source": "moving_time"
-        },
-        "power_target_basis": {
-          "source": "activity.icu_ftp",
-          "ftp": 234,
-          "plan_ftp": 236
-        },
-        "steps": [
-          {
-            "duration_s": 2638,
-            "target_w": 131.04
-          },
-          {
-            "duration_s": 103,
-            "target_w": 219.96
-          },
-          {
-            "duration_s": 727,
-            "target_w": 124.02
-          },
-          {
-            "duration_s": 85,
-            "target_w": 212.94
-          },
-          {
-            "duration_s": 1449,
-            "target_w": 140.4
-          },
-          {
-            "duration_s": 16,
-            "target_w": 453.96
-          },
-          {
-            "duration_s": 23,
-            "target_w": 205.92
-          },
-          {
-            "duration_s": 11,
-            "target_w": 397.8
-          },
-          {
-            "duration_s": 426,
-            "target_w": 154.44
-          },
-          {
-            "duration_s": 8,
-            "target_w": 407.16
-          },
-          {
-            "duration_s": 370,
-            "target_w": 154.44
-          },
-          {
-            "duration_s": 10,
-            "target_w": 400.14
-          },
-          {
-            "duration_s": 91,
-            "target_w": 180.18
-          },
-          {
-            "duration_s": 55,
-            "target_w": 285.48
-          },
-          {
-            "duration_s": 958,
-            "target_w": 135.72
-          }
-        ],
-        "thirds": [
-          [
-            0,
-            2372,
-            95.9,
-            209.2,
-            106.0,
-            64.5,
-            91.95,
-            91.95,
-            91.95,
-            12.7
-          ],
-          [
-            2372,
-            4745,
-            112.4,
-            205.3,
-            110.7,
-            65.5,
-            76.99,
-            76.99,
-            76.99,
-            12.1
-          ],
-          [
-            4745,
-            7118,
-            111.9,
-            251.1,
-            111.1,
-            66.7,
-            94.52,
-            94.52,
-            94.52,
-            13.24
-          ]
-        ],
-        "issues": [
-          "most_steps_disagree"
-        ],
-        "cache": {
-          "activity_key": "16bc80dc3f9a20b92a814cdd6780630bad3007f132bdaa7f069ce961fff79f89",
-          "event_key": "91e13971bebb20fada772e51de9a211a0c43ea8efcd81562b3e8f9a45e6dabf6",
-          "plan_key": "7eea138b990256347da0d5863fbc35d34da18e83f386fd46ffbabf77fdf85777",
-          "plan_key_version": 2,
-          "sampled_at": "2026-11-29T22:29:34.796890+00:00",
-          "next_refresh_at": "2026-11-30T22:29:34.796890+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i210481697",
       "date": "2026-11-16",
@@ -4437,25 +4281,6 @@
     }
   ],
   "fetch_state": {
-    "i210087573": {
-      "date": "2026-11-15",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-15T01:27:42.028535",
-        "last_attempt": "2026-11-15T01:27:42.028535",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-14T21:26:48.027+00:00"
-      },
-      "streams": {
-        "attempts": 16,
-        "first_seen": "2026-11-15T01:27:42.028535",
-        "last_attempt": "2026-11-18T06:07:06.757125",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i210481697": {
       "date": "2026-11-16",
       "intervals": {
@@ -4686,12 +4511,12 @@
         "source_icu_sync_date": "2026-11-27T22:20:07.305+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-11-28T01:09:51.715772",
-        "last_attempt": "2026-11-29T22:29:34.297144",
+        "last_attempt": "2026-11-30T03:58:02.442662",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-11-29T22:59:34.297144"
+        "next_retry_at": "2026-11-30T04:28:02.442662"
       }
     }
   }
