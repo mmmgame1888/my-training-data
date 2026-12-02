@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:28:19.903106",
+  "generated_at": "2026-12-02T04:00:44.793141",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -7,223 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i210864070",
-      "date": "2026-11-17",
-      "start_datetime": "2026-11-17T06:04:32",
-      "type": "VirtualRide",
-      "name": "A.1. Threshold",
-      "interval_summary": [
-        "2x 9m53s 224w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 737,
-          "moving_secs": 737,
-          "start_secs": 0,
-          "end_secs": 737,
-          "avg_power": 145,
-          "max_power": 232,
-          "avg_hr": 119,
-          "max_hr": 145,
-          "min_hr": 74,
-          "avg_cadence": 81.96836,
-          "zone": 2,
-          "w_bal_start": 20039,
-          "w_bal_end": 20030,
-          "training_load": 9.151523
-        },
-        {
-          "type": "WORK",
-          "label": "593s@224w96rpm",
-          "duration_secs": 594,
-          "moving_secs": 594,
-          "start_secs": 737,
-          "end_secs": 1331,
-          "avg_power": 223,
-          "max_power": 240,
-          "avg_hr": 156,
-          "max_hr": 165,
-          "min_hr": 127,
-          "avg_cadence": 95.6633,
-          "zone": 4,
-          "w_bal_start": 20030,
-          "w_bal_end": 18676,
-          "training_load": 16.353008
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 249,
-          "moving_secs": 249,
-          "start_secs": 1331,
-          "end_secs": 1580,
-          "avg_power": 111,
-          "max_power": 231,
-          "avg_hr": 134,
-          "max_hr": 164,
-          "min_hr": 123,
-          "avg_cadence": 73.95984,
-          "zone": 1,
-          "w_bal_start": 18677,
-          "w_bal_end": 19696,
-          "training_load": 2.1884766
-        },
-        {
-          "type": "WORK",
-          "label": "593s@224w96rpm",
-          "duration_secs": 591,
-          "moving_secs": 591,
-          "start_secs": 1580,
-          "end_secs": 2171,
-          "avg_power": 225,
-          "max_power": 245,
-          "avg_hr": 163,
-          "max_hr": 171,
-          "min_hr": 126,
-          "avg_cadence": 95.85279,
-          "zone": 4,
-          "w_bal_start": 19696,
-          "w_bal_end": 17850,
-          "training_load": 16.563572
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 313,
-          "moving_secs": 313,
-          "start_secs": 2171,
-          "end_secs": 2484,
-          "avg_power": 118,
-          "max_power": 215,
-          "avg_hr": 143,
-          "max_hr": 171,
-          "min_hr": 130,
-          "avg_cadence": 77.69329,
-          "zone": 1,
-          "w_bal_start": 17851,
-          "w_bal_end": 19622,
-          "training_load": 2.9806283
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "unknown",
-        "plan": {
-          "event_id": "144061050",
-          "updated": "2026-11-17T04:31:30.240+00:00",
-          "name": "A.1. Threshold",
-          "duration_s": 2460,
-          "duration_source": "moving_time"
-        },
-        "power_target_basis": {
-          "source": "activity.icu_ftp",
-          "ftp": 224,
-          "plan_ftp": 236
-        },
-        "steps": [
-          {
-            "duration_s": 120,
-            "target_w": 112.0
-          },
-          {
-            "duration_s": 120,
-            "target_w": 134.4
-          },
-          {
-            "duration_s": 180,
-            "target_w": 152.32
-          },
-          {
-            "duration_s": 60,
-            "target_w": 179.2
-          },
-          {
-            "duration_s": 60,
-            "target_w": 201.6
-          },
-          {
-            "duration_s": 180,
-            "target_w": 145.6
-          },
-          {
-            "supported": false,
-            "duration_s": 1680
-          },
-          {
-            "duration_s": 60,
-            "target_w": 112.0
-          }
-        ],
-        "thirds": [
-          [
-            0,
-            827,
-            154.4,
-            126.1,
-            121.5,
-            83.1,
-            98.79,
-            98.79,
-            98.79,
-            0.61
-          ],
-          [
-            827,
-            1655,
-            190.4,
-            157.6,
-            150.2,
-            89.4,
-            100.0,
-            100.0,
-            100.0,
-            2.9
-          ],
-          [
-            1655,
-            2483,
-            185.4,
-            153.5,
-            157.7,
-            89.2,
-            100.0,
-            100.0,
-            100.0,
-            0.97
-          ]
-        ],
-        "efforts": [
-          [
-            737,
-            1331,
-            223,
-            156,
-            95.6633
-          ],
-          [
-            1580,
-            2171,
-            225,
-            163,
-            95.85279
-          ]
-        ],
-        "issues": [
-          "unsupported_steps",
-          "efforts_from_interval_cache"
-        ],
-        "cache": {
-          "activity_key": "efece4d3ff4546e844a54c7a8cb41b066ae12a927c0dd18c4ae083ed675e7cd9",
-          "event_key": "4a543d57a2904fc81ed77e2033991afde2f64a56abfe9b7bbcbfe5c40f43f797",
-          "plan_key": "ab2103258af2df2861ac128925cceb3102037c7c117c7c2105d5de61206088dd",
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-01T06:28:20.706279+00:00",
-          "next_refresh_at": "2026-12-02T06:28:20.706279+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i211743854",
       "date": "2026-11-19",
@@ -479,8 +262,8 @@
           "event_key": "117735bf7d7aaa40c7f7410dd4c475f03c03c02442523bdfd11ec8f29277f137",
           "plan_key": "9b62a0f647844b54c0b6fc77c3b99a182004ae5c2a191b28e26fc9a84d6eb3ae",
           "plan_key_version": 2,
-          "sampled_at": "2026-11-30T15:07:30.799356+00:00",
-          "next_refresh_at": "2026-12-01T15:07:30.799356+00:00"
+          "sampled_at": "2026-12-02T04:00:45.276535+00:00",
+          "next_refresh_at": "2026-12-03T04:00:45.276535+00:00"
         }
       }
     },
@@ -586,8 +369,8 @@
           "event_key": "50c5a7a85a7652119c3a4b8547ab88912a431bee59d63b1558ed9535b29c1b80",
           "plan_key": "b8ec6269137d3c10ac5c125fcf7c10bbee93f856aa20165c90194d9cc3b33421",
           "plan_key_version": 2,
-          "sampled_at": "2026-11-30T15:07:30.799356+00:00",
-          "next_refresh_at": "2026-12-01T15:07:30.799356+00:00"
+          "sampled_at": "2026-12-02T04:00:45.276535+00:00",
+          "next_refresh_at": "2026-12-03T04:00:45.276535+00:00"
         }
       }
     },
@@ -1529,8 +1312,8 @@
           "event_key": "096245417cca16fa2379fcd450922df26e23120318e9cfc11b9f6aef470e12e4",
           "plan_key": "bbac8ab5e0c88ba0939d86b0a01097b1d861baa2109f8bf2afef2766cdf8cb8f",
           "plan_key_version": 2,
-          "sampled_at": "2026-11-30T15:07:30.799356+00:00",
-          "next_refresh_at": "2026-12-01T15:07:30.799356+00:00"
+          "sampled_at": "2026-12-02T04:00:45.276535+00:00",
+          "next_refresh_at": "2026-12-03T04:00:45.276535+00:00"
         }
       }
     },
@@ -1983,8 +1766,8 @@
           "event_key": "0d093419a71428ca49de5daa493c2982aff8316b9870f6cd33efacae7475b70d",
           "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-11-30T15:07:30.799356+00:00",
-          "next_refresh_at": "2026-12-01T15:07:30.799356+00:00"
+          "sampled_at": "2026-12-02T04:00:45.276535+00:00",
+          "next_refresh_at": "2026-12-03T04:00:45.276535+00:00"
         }
       }
     },
@@ -4140,32 +3923,86 @@
           "event_key": "e9de9ae48e8e629cf2daf69285bfea7e2814aebdc469820f5f3e6acd2e63d094",
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-30T15:07:30.799356+00:00",
-          "next_refresh_at": "2026-12-01T15:07:30.799356+00:00"
+          "sampled_at": "2026-12-02T04:00:45.276535+00:00",
+          "next_refresh_at": "2026-12-03T04:00:45.276535+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i217081389",
+      "date": "2026-12-02",
+      "start_datetime": "2026-12-02T07:27:33",
+      "type": "EBikeRide",
+      "name": "E-Bike Ride",
+      "interval_summary": null,
+      "intervals": [],
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "unknown",
+        "plan": {
+          "event_id": "162191926",
+          "updated": "2026-11-29T19:50:18.927+00:00",
+          "name": "E-Bike Ride",
+          "duration_s": 2539,
+          "duration_source": "moving_time"
+        },
+        "thirds": [
+          [
+            0,
+            1017,
+            null,
+            null,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            null
+          ],
+          [
+            1017,
+            2034,
+            null,
+            null,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            null
+          ],
+          [
+            2034,
+            3051,
+            null,
+            null,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            null
+          ]
+        ],
+        "issues": [
+          "efforts_transient",
+          "efforts_unavailable"
+        ],
+        "cache": {
+          "activity_key": "3f529cfb4228a3718b9dd6c5054f8ddfc482afd23d108b80f0c96e2128c52b8c",
+          "event_key": "a6ef8e316acce99ecbfbb8f249a760cae7fbb5dacebb2c4ba377a875f140a7ac",
+          "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-02T04:00:45.276535+00:00",
+          "next_refresh_at": "2026-12-02T05:00:45.276535+00:00",
+          "status": "unavailable",
+          "failures": 1
         }
       }
     }
   ],
   "fetch_state": {
-    "i210864070": {
-      "date": "2026-11-17",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-17T02:56:51.833163",
-        "last_attempt": "2026-11-17T02:56:51.833163",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-16T17:46:05.345+00:00"
-      },
-      "streams": {
-        "attempts": 13,
-        "first_seen": "2026-11-17T02:56:51.833163",
-        "last_attempt": "2026-11-20T03:31:14.739671",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i211743854": {
       "date": "2026-11-19",
       "paired_planned": true,
@@ -4348,6 +4185,25 @@
         "last_attempt": "2026-12-01T06:28:19.903106",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i217081389": {
+      "date": "2026-12-02",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-02T04:00:44.793141",
+        "last_attempt": "2026-12-02T04:00:44.793141",
+        "status": "pending",
+        "reason": "transient",
+        "next_retry_at": "2026-12-02T04:05:44.793141"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-02T04:00:44.793141",
+        "last_attempt": "2026-12-02T04:00:44.793141",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-02T04:05:44.793141"
       }
     }
   }
