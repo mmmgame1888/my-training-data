@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:05:27.614713",
+  "generated_at": "2026-12-07T03:00:15.415096",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -7,89 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i212983803",
-      "date": "2026-11-22",
-      "start_datetime": "2026-11-22T10:14:31",
-      "type": "GravelRide",
-      "name": "Morning E-Bike Ride",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2967,
-          "moving_secs": 1656,
-          "start_secs": 0,
-          "end_secs": 2967,
-          "avg_power": 136,
-          "max_power": 438,
-          "avg_cadence": 70.84356,
-          "zone": 2,
-          "w_bal_start": 20039,
-          "w_bal_end": 19598,
-          "training_load": 19.058826
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_steps",
-        "plan": {
-          "event_id": "144061565",
-          "updated": "2026-10-12T21:46:20.115+00:00",
-          "name": "Morning E-Bike Ride",
-          "duration_s": 2539,
-          "duration_source": "moving_time"
-        },
-        "thirds": [
-          [
-            0,
-            988,
-            115.1,
-            84.3,
-            null,
-            67.8,
-            74.19,
-            0.0,
-            74.19,
-            9.69
-          ],
-          [
-            988,
-            1977,
-            47.2,
-            2.1,
-            null,
-            29.7,
-            4.55,
-            0.0,
-            4.45,
-            40.0
-          ],
-          [
-            1977,
-            2966,
-            158.5,
-            140.1,
-            null,
-            75.5,
-            89.38,
-            0.0,
-            89.38,
-            5.09
-          ]
-        ],
-        "cache": {
-          "activity_key": "13785dc3218bf837458514a58e117f6c0abcf1ca246444aaba52c902f7ad0096",
-          "event_key": "52520e4fdf3cd65813238d396478011b501c7f407b58e090ad5e49d6ab1ed9ee",
-          "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i213482299",
       "date": "2026-11-23",
@@ -3172,24 +3089,6 @@
     }
   ],
   "fetch_state": {
-    "i212983803": {
-      "date": "2026-11-22",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-22T00:10:34.829697",
-        "last_attempt": "2026-11-22T00:10:34.829697",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-21T22:04:21.094+00:00"
-      },
-      "streams": {
-        "attempts": 11,
-        "first_seen": "2026-11-22T00:10:34.829697",
-        "last_attempt": "2026-11-25T13:55:24.229742",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i213482299": {
       "date": "2026-11-23",
       "paired_planned": true,
@@ -3345,12 +3244,12 @@
         "source_icu_sync_date": "2026-12-05T22:02:19.843+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-06T03:41:59.681991",
-        "last_attempt": "2026-12-06T21:05:27.614713",
+        "last_attempt": "2026-12-07T03:00:15.415096",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T21:10:27.614713"
+        "next_retry_at": "2026-12-07T03:05:15.415096"
       }
     }
   }
