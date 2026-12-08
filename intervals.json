@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:43:50.368198",
+  "generated_at": "2026-12-08T03:59:23.616365",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -7,243 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i213482299",
-      "date": "2026-11-23",
-      "start_datetime": "2026-11-23T05:38:53",
-      "type": "VirtualRide",
-      "name": "C.1. Endurance with tempo touches",
-      "interval_summary": [
-        "3x 3m59s 196w"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 965,
-          "moving_secs": 965,
-          "start_secs": 0,
-          "end_secs": 965,
-          "avg_power": 139,
-          "max_power": 190,
-          "avg_cadence": 88.256996,
-          "zone": 2,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 10.286414
-        },
-        {
-          "type": "WORK",
-          "label": "239s@196w94rpm",
-          "duration_secs": 237,
-          "moving_secs": 237,
-          "start_secs": 965,
-          "end_secs": 1202,
-          "avg_power": 197,
-          "max_power": 208,
-          "avg_cadence": 94.13502,
-          "zone": 3,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 4.901152
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 240,
-          "moving_secs": 240,
-          "start_secs": 1202,
-          "end_secs": 1442,
-          "avg_power": 124,
-          "max_power": 192,
-          "avg_cadence": 89.504166,
-          "zone": 1,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 2.274258
-        },
-        {
-          "type": "WORK",
-          "label": "239s@196w94rpm",
-          "duration_secs": 240,
-          "moving_secs": 240,
-          "start_secs": 1442,
-          "end_secs": 1682,
-          "avg_power": 196,
-          "max_power": 207,
-          "avg_cadence": 94.025,
-          "zone": 3,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 4.912418
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 241,
-          "moving_secs": 241,
-          "start_secs": 1682,
-          "end_secs": 1923,
-          "avg_power": 124,
-          "max_power": 192,
-          "avg_cadence": 89.73029,
-          "zone": 1,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 2.283734
-        },
-        {
-          "type": "WORK",
-          "label": "239s@196w94rpm",
-          "duration_secs": 239,
-          "moving_secs": 239,
-          "start_secs": 1923,
-          "end_secs": 2162,
-          "avg_power": 196,
-          "max_power": 207,
-          "avg_cadence": 94.686195,
-          "zone": 3,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 4.8919497
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 852,
-          "moving_secs": 852,
-          "start_secs": 2162,
-          "end_secs": 3014,
-          "avg_power": 126,
-          "max_power": 192,
-          "avg_cadence": 87.393196,
-          "zone": 2,
-          "w_bal_start": 20039,
-          "w_bal_end": 20039,
-          "training_load": 8.073616
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "unknown",
-        "plan": {
-          "event_id": "157030543",
-          "updated": "2026-11-22T08:34:43.719+00:00",
-          "name": "C.1. Endurance with tempo touches",
-          "duration_s": 3000,
-          "duration_source": "moving_time"
-        },
-        "power_target_basis": {
-          "source": "activity.icu_ftp",
-          "ftp": 226
-        },
-        "steps": [
-          {
-            "duration_s": 120,
-            "target_w": 113.0
-          },
-          {
-            "duration_s": 180,
-            "target_w": 135.6
-          },
-          {
-            "duration_s": 180,
-            "target_w": 146.9
-          },
-          {
-            "duration_s": 120,
-            "target_w": 158.2
-          },
-          {
-            "duration_s": 360,
-            "target_w": 140.12
-          },
-          {
-            "supported": false,
-            "duration_s": 1440
-          },
-          {
-            "duration_s": 420,
-            "target_w": 140.12
-          },
-          {
-            "duration_s": 180,
-            "target_w": 113.0
-          }
-        ],
-        "thirds": [
-          [
-            0,
-            1004,
-            141.7,
-            142.3,
-            null,
-            88.5,
-            100.0,
-            0.0,
-            100.0,
-            0.0
-          ],
-          [
-            1004,
-            2008,
-            162.1,
-            162.7,
-            null,
-            92.1,
-            100.0,
-            0.0,
-            100.0,
-            0.0
-          ],
-          [
-            2008,
-            3013,
-            137.8,
-            138.5,
-            null,
-            88.5,
-            100.0,
-            0.0,
-            100.0,
-            1.39
-          ]
-        ],
-        "efforts": [
-          [
-            965,
-            1202,
-            197,
-            null,
-            94.13502
-          ],
-          [
-            1442,
-            1682,
-            196,
-            null,
-            94.025
-          ],
-          [
-            1923,
-            2162,
-            196,
-            null,
-            94.686195
-          ]
-        ],
-        "issues": [
-          "unsupported_steps",
-          "efforts_from_interval_cache"
-        ],
-        "cache": {
-          "activity_key": "338ab82378aa5f8cf0aef06489b36433027da0fbde27dca6de82042548d0393d",
-          "event_key": "d93319b33d9b7bec9cbcb10cd4876f8e7b5aa47742df23760a25f1c1c57518b7",
-          "plan_key": "3e189ae806adb23cf453f0642db33f057a9423942d917d53d7406cf0b0ce36cb",
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i213904590",
       "date": "2026-11-24",
@@ -306,8 +69,8 @@
           "event_key": "4a91cc7339808b48ec34a3745c59356d3e48109d4a4a6d9f8a256be77ee6fde4",
           "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -373,8 +136,8 @@
           "event_key": "0d093419a71428ca49de5daa493c2982aff8316b9870f6cd33efacae7475b70d",
           "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -490,8 +253,8 @@
           "event_key": "c6310202019d9c73976e85355da03b46b19ef1b36a639cf35ce1ca5752ad726b",
           "plan_key": "816b317daab08bfaedd5a237c2d52f352e9e365bca581114817923b2c759251c",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -619,8 +382,8 @@
           "event_key": "e12603d4f354283d6c7023edf8c22aa55f0fd380e7354e6ecc6ccf8e7d114fa8",
           "plan_key": "1ac7d86f9f00aeff7a8207adffc6a706c233c90310f125f8b1be1e39e90530d8",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -2530,8 +2293,8 @@
           "event_key": "e9de9ae48e8e629cf2daf69285bfea7e2814aebdc469820f5f3e6acd2e63d094",
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -2597,8 +2360,8 @@
           "event_key": "a6ef8e316acce99ecbfbb8f249a760cae7fbb5dacebb2c4ba377a875f140a7ac",
           "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -2664,8 +2427,8 @@
           "event_key": "61aa7a2868bf77dce203ca315367fa091b7227fe72cd71539dd7fc8b0927aad9",
           "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-06T21:05:27.918127+00:00",
-          "next_refresh_at": "2026-12-07T21:05:27.918127+00:00"
+          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
+          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
         }
       }
     },
@@ -3089,25 +2852,6 @@
     }
   ],
   "fetch_state": {
-    "i213482299": {
-      "date": "2026-11-23",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-23T02:16:43.935439",
-        "last_attempt": "2026-11-23T02:16:43.935439",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-23T02:06:50.644+00:00"
-      },
-      "streams": {
-        "attempts": 10,
-        "first_seen": "2026-11-23T02:16:43.935439",
-        "last_attempt": "2026-11-26T14:44:39.111356",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i213904590": {
       "date": "2026-11-24",
       "intervals": {
@@ -3244,12 +2988,12 @@
         "source_icu_sync_date": "2026-12-05T22:02:19.843+00:00"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-06T03:41:59.681991",
-        "last_attempt": "2026-12-07T14:43:50.368198",
+        "last_attempt": "2026-12-08T03:59:23.616365",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-07T14:48:50.368198"
+        "next_retry_at": "2026-12-08T04:04:23.616365"
       }
     }
   }
