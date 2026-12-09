@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-09T01:40:28.276875+00:00",
+        "updated_at": "2026-12-09T14:19:43.398566+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-09T01:40:31.820206+00:00",
+        "updated_at": "2026-12-09T14:19:49.240478+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-09T01:40:31.821280+00:00",
+        "updated_at": "2026-12-09T14:19:49.241858+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-09T01:40:21.611006+00:00",
+        "updated_at": "2026-12-09T14:19:38.475952+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-09T01:40:28.276623+00:00",
+        "updated_at": "2026-12-09T14:19:43.398288+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-09T01:40:31.832280+00:00",
+        "updated_at": "2026-12-09T14:19:49.253858+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-09T01:40:28.277464+00:00",
+        "updated_at": "2026-12-09T14:19:43.399157+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -257,7 +257,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-09T01:40:31.255117",
+    "last_updated": "2026-12-09T14:19:48.623086",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -351,10 +351,10 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-09T01:40:27.539424+00:00",
+    "source_updated_at": "2026-12-09T14:19:42.314248+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
-    "status": "assessed",
-    "reason": null,
+    "status": "not_assessed",
+    "reason": "current_date_mismatch",
     "confidence": "low",
     "readiness_eligible": false,
     "reference": {
@@ -383,7 +383,7 @@
           "sleep_formatted": "7h",
           "status": "observed",
           "reason": null,
-          "below_reference": true
+          "below_reference": null
         },
         {
           "date": "2026-12-04",
@@ -392,7 +392,7 @@
           "sleep_formatted": "5h29m",
           "status": "observed",
           "reason": null,
-          "below_reference": true
+          "below_reference": null
         },
         {
           "date": "2026-12-05",
@@ -401,7 +401,7 @@
           "sleep_formatted": "8h19m",
           "status": "observed",
           "reason": null,
-          "below_reference": false
+          "below_reference": null
         },
         {
           "date": "2026-12-06",
@@ -410,7 +410,7 @@
           "sleep_formatted": "7h25m",
           "status": "observed",
           "reason": null,
-          "below_reference": false
+          "below_reference": null
         },
         {
           "date": "2026-12-07",
@@ -419,7 +419,7 @@
           "sleep_formatted": "7h7m",
           "status": "observed",
           "reason": null,
-          "below_reference": false
+          "below_reference": null
         },
         {
           "date": "2026-12-08",
@@ -428,7 +428,7 @@
           "sleep_formatted": "7h",
           "status": "observed",
           "reason": null,
-          "below_reference": true
+          "below_reference": null
         },
         {
           "date": "2026-12-09",
@@ -437,23 +437,20 @@
           "sleep_formatted": "6h54m",
           "status": "observed",
           "reason": null,
-          "below_reference": true
+          "below_reference": null
         }
       ],
-      "below_reference_nights": 4,
+      "below_reference_nights": null,
       "mean_seconds": 25320,
       "mean_hours": 7.03,
       "mean_formatted": "7h2m",
-      "latest_three_difference_sum_seconds": 570.0,
-      "consecutive_observed_below_reference": 2,
-      "run_formatted": "2",
-      "run_dates": [
-        "2026-12-08",
-        "2026-12-09"
-      ],
-      "run_boundary": "observed_not_below"
+      "latest_three_difference_sum_seconds": null,
+      "consecutive_observed_below_reference": null,
+      "run_formatted": null,
+      "run_dates": [],
+      "run_boundary": null
     },
-    "repeat_context": false
+    "repeat_context": null
   },
   "health_context": {
     "source_status": "ok",
@@ -470,7 +467,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-11-27",
-    "age_days": 11,
+    "age_days": 12,
     "total_months": 32,
     "history_confidence": "high"
   },
@@ -556,7 +553,7 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 98.0,
+      "spO2": 94.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
@@ -1616,7 +1613,7 @@
     "p_max": 1104,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-09T01:40:30.186683",
+    "calculation_timestamp": "2026-12-09T14:19:47.393252",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -10438,7 +10435,7 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 98.0,
+      "spO2": 94.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
