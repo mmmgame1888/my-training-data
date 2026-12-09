@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:22:21.480190",
+  "generated_at": "2026-12-09T01:40:29.762005",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -7,140 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i213904590",
-      "date": "2026-11-24",
-      "start_datetime": "2026-11-24T16:20:56",
-      "type": "EBikeRide",
-      "name": "E-Bike Ride",
-      "interval_summary": null,
-      "intervals": [],
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_steps",
-        "plan": {
-          "event_id": "159883744",
-          "updated": "2026-11-23T23:49:41.729+00:00",
-          "name": "E-Bike Ride",
-          "duration_s": 2539,
-          "duration_source": "moving_time"
-        },
-        "thirds": [
-          [
-            0,
-            1026,
-            null,
-            null,
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            null
-          ],
-          [
-            1026,
-            2052,
-            null,
-            null,
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            null
-          ],
-          [
-            2052,
-            3079,
-            null,
-            null,
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            null
-          ]
-        ],
-        "cache": {
-          "activity_key": "b4f06585ebbba322eeb9674722ac4755941fff7c338f8043230ad33bb35d59f5",
-          "event_key": "4a91cc7339808b48ec34a3745c59356d3e48109d4a4a6d9f8a256be77ee6fde4",
-          "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
-          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
-        }
-      }
-    },
-    {
-      "activity_id": "i213763077",
-      "date": "2026-11-24",
-      "start_datetime": "2026-11-24T07:00:31",
-      "type": "EBikeRide",
-      "name": "Morning E-Bike Ride",
-      "interval_summary": null,
-      "intervals": [],
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_steps",
-        "plan": {
-          "event_id": "97765961",
-          "updated": "2026-11-17T03:11:20.149+00:00",
-          "name": "Morning E-Bike Ride",
-          "duration_s": 2539,
-          "duration_source": "moving_time"
-        },
-        "thirds": [
-          [
-            0,
-            993,
-            null,
-            null,
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            null
-          ],
-          [
-            993,
-            1987,
-            null,
-            null,
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            null
-          ],
-          [
-            1987,
-            2981,
-            null,
-            null,
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            null
-          ]
-        ],
-        "cache": {
-          "activity_key": "d8cf02966097dec388266870270e81c0c4990e1c2689828b45c0bbda95ce2d58",
-          "event_key": "0d093419a71428ca49de5daa493c2982aff8316b9870f6cd33efacae7475b70d",
-          "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-08T03:59:23.931672+00:00",
-          "next_refresh_at": "2026-12-09T03:59:23.931672+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i214359507",
       "date": "2026-11-25",
@@ -2852,40 +2718,6 @@
     }
   ],
   "fetch_state": {
-    "i213904590": {
-      "date": "2026-11-24",
-      "intervals": {
-        "attempts": 10,
-        "first_seen": "2026-11-24T08:39:29.034311",
-        "last_attempt": "2026-11-27T17:21:31.293230",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      },
-      "streams": {
-        "attempts": 10,
-        "first_seen": "2026-11-24T08:39:29.034311",
-        "last_attempt": "2026-11-27T17:21:31.293230",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
-    "i213763077": {
-      "date": "2026-11-24",
-      "intervals": {
-        "attempts": 9,
-        "first_seen": "2026-11-24T08:39:29.034311",
-        "last_attempt": "2026-11-27T06:57:46.511879",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      },
-      "streams": {
-        "attempts": 9,
-        "first_seen": "2026-11-24T08:39:29.034311",
-        "last_attempt": "2026-11-27T06:57:46.511879",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i214359507": {
       "date": "2026-11-25",
       "paired_planned": true,
@@ -2988,12 +2820,12 @@
         "source_icu_sync_date": "2026-12-05T22:02:19.843+00:00"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-06T03:41:59.681991",
-        "last_attempt": "2026-12-08T15:22:21.480190",
+        "last_attempt": "2026-12-09T01:40:29.762005",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-08T15:52:21.480190"
+        "next_retry_at": "2026-12-09T02:10:29.762005"
       }
     }
   }
