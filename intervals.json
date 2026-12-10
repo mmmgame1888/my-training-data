@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:19:45.021420",
+  "generated_at": "2026-12-10T05:29:25.439085",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -7,123 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i214359507",
-      "date": "2026-11-25",
-      "start_datetime": "2026-11-25T15:57:56",
-      "type": "GravelRide",
-      "name": "Easy",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2176,
-          "moving_secs": 2137,
-          "start_secs": 0,
-          "end_secs": 2176,
-          "avg_power": 144,
-          "max_power": 368,
-          "avg_hr": 122,
-          "max_hr": 136,
-          "min_hr": 85,
-          "avg_cadence": 74.34299,
-          "zone": 2,
-          "w_bal_start": 20039,
-          "w_bal_end": 19780,
-          "training_load": 24.589806
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "not_followed",
-        "plan": {
-          "event_id": "144064930",
-          "updated": "2026-11-23T23:48:54.529+00:00",
-          "name": "Easy",
-          "duration_s": 1800,
-          "duration_source": "moving_time"
-        },
-        "power_target_basis": {
-          "source": "activity.icu_ftp",
-          "ftp": 236,
-          "plan_ftp": 226
-        },
-        "steps": [
-          {
-            "duration_s": 60,
-            "target_w": 118.0
-          },
-          {
-            "duration_s": 120,
-            "target_w": 129.8
-          },
-          {
-            "duration_s": 120,
-            "target_w": 141.6
-          },
-          {
-            "duration_s": 1260,
-            "target_w": 162.84
-          },
-          {
-            "duration_s": 240,
-            "target_w": 129.8
-          }
-        ],
-        "offset_s": 2,
-        "thirds": [
-          [
-            0,
-            725,
-            148.9,
-            107.4,
-            118.8,
-            77.2,
-            99.45,
-            99.45,
-            99.45,
-            4.3
-          ],
-          [
-            725,
-            1450,
-            136.1,
-            94.3,
-            123.4,
-            68.8,
-            95.59,
-            95.59,
-            95.59,
-            7.94
-          ],
-          [
-            1450,
-            2175,
-            149.7,
-            108.5,
-            126.5,
-            76.9,
-            100.0,
-            100.0,
-            100.0,
-            2.21
-          ]
-        ],
-        "issues": [
-          "most_steps_disagree"
-        ],
-        "cache": {
-          "activity_key": "ae87c1c0d44b770779f57863d0873f9ba175932350a217410ddc5a8e64da8260",
-          "event_key": "c6310202019d9c73976e85355da03b46b19ef1b36a639cf35ce1ca5752ad726b",
-          "plan_key": "816b317daab08bfaedd5a237c2d52f352e9e365bca581114817923b2c759251c",
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-09T14:19:45.739049+00:00",
-          "next_refresh_at": "2026-12-10T14:19:45.739049+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i214613884",
       "date": "2026-11-26",
@@ -2711,32 +2594,13 @@
           "event_key": "c4db1d4abf7295aadb2b84297e3695c6d1c1fddb534be39d85fa02dfe1ca3fca",
           "plan_key": "8e9c764c9be6354cf7841bc456c0c46b2d264e721532acf83c45958377d05d44",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-08T15:22:21.928408+00:00",
-          "next_refresh_at": "2026-12-09T15:22:21.928408+00:00"
+          "sampled_at": "2026-12-10T05:29:25.439753+00:00",
+          "next_refresh_at": "2026-12-11T05:29:25.439753+00:00"
         }
       }
     }
   ],
   "fetch_state": {
-    "i214359507": {
-      "date": "2026-11-25",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-25T13:55:24.229742",
-        "last_attempt": "2026-11-25T13:55:24.229742",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-25T03:34:46.679+00:00"
-      },
-      "streams": {
-        "attempts": 11,
-        "first_seen": "2026-11-25T13:55:24.229742",
-        "last_attempt": "2026-11-28T17:57:44.517507",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i214613884": {
       "date": "2026-11-26",
       "paired_planned": true,
