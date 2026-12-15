@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:55:09.440893",
+  "generated_at": "2026-12-15T13:10:10.801247",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -132,12 +132,12 @@
           ]
         ],
         "cache": {
-          "activity_key": "17026bdd82c8d5f5a5c49088c2fdd474b2a06e35992f86962b455a4bf6eeb72a",
+          "activity_key": "4711fb0661eed36522e18f6aceccfaea9cbfbaa62c8ed82e8da1bac4fbcaa16e",
           "event_key": "61aa7a2868bf77dce203ca315367fa091b7227fe72cd71539dd7fc8b0927aad9",
           "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-14T16:55:11.008451+00:00",
-          "next_refresh_at": "2026-12-15T16:55:11.008451+00:00"
+          "sampled_at": "2026-12-15T13:10:11.496604+00:00",
+          "next_refresh_at": "2026-12-16T13:10:11.496604+00:00"
         }
       }
     },
@@ -554,8 +554,8 @@
           "event_key": "c4db1d4abf7295aadb2b84297e3695c6d1c1fddb534be39d85fa02dfe1ca3fca",
           "plan_key": "8e9c764c9be6354cf7841bc456c0c46b2d264e721532acf83c45958377d05d44",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-14T01:34:45.049904+00:00",
-          "next_refresh_at": "2026-12-15T01:34:45.049904+00:00"
+          "sampled_at": "2026-12-15T13:10:11.496604+00:00",
+          "next_refresh_at": "2026-12-16T13:10:11.496604+00:00"
         }
       }
     },
@@ -842,7 +842,14 @@
       "session_structure": {
         "version": 6,
         "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
+        "status": "no_steps",
+        "plan": {
+          "event_id": "162195457",
+          "updated": "2026-12-14T21:23:28.956+00:00",
+          "name": "E-Bike Ride",
+          "duration_s": 2539,
+          "duration_source": "moving_time"
+        },
         "thirds": [
           [
             0,
@@ -882,12 +889,12 @@
           ]
         ],
         "cache": {
-          "activity_key": "a9e7a8904b922ff77c81066ef8867ffd4c4c9e797f519f591c91cf578ba80950",
-          "event_key": null,
-          "plan_key": null,
+          "activity_key": "298e63c774b58bd391d8ab3fa4b845f1ce4db514ff1048eaaf3f20576b87931e",
+          "event_key": "428592c455894db8831e2a36ac117f7860cc6d714b2cff859026296c5e84fef6",
+          "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-14T01:34:45.049904+00:00",
-          "next_refresh_at": "2026-12-15T01:34:45.049904+00:00"
+          "sampled_at": "2026-12-15T13:10:11.496604+00:00",
+          "next_refresh_at": "2026-12-16T13:10:11.496604+00:00"
         }
       }
     },
@@ -918,7 +925,14 @@
       "session_structure": {
         "version": 6,
         "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
+        "status": "no_steps",
+        "plan": {
+          "event_id": "162195439",
+          "updated": "2026-12-14T21:23:27.092+00:00",
+          "name": "E-Bike Ride",
+          "duration_s": 2539,
+          "duration_source": "moving_time"
+        },
         "thirds": [
           [
             0,
@@ -958,12 +972,12 @@
           ]
         ],
         "cache": {
-          "activity_key": "0cf08a12233c5735a71e54e637d7d745d70fe733a44e45b995df5e2de1f164cb",
-          "event_key": null,
-          "plan_key": null,
+          "activity_key": "beddafa09de5c35b0e51b3f340f00e01e59eac7c02c2c4dbd3033e6186290681",
+          "event_key": "487883375563999d292c1532944d403c4b7caa99c8a507eb5a1988290466828d",
+          "plan_key": "0f9424d94a9755ad05176c202c54e3f3ad7a481c010fceefd3c5e72fe7e27706",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-14T16:55:11.008451+00:00",
-          "next_refresh_at": "2026-12-15T16:55:11.008451+00:00"
+          "sampled_at": "2026-12-15T13:10:11.496604+00:00",
+          "next_refresh_at": "2026-12-16T13:10:11.496604+00:00"
         }
       }
     }
@@ -1033,12 +1047,12 @@
         "source_icu_sync_date": "2026-12-12T21:21:27.947+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-13T09:26:45.979761",
-        "last_attempt": "2026-12-14T16:55:09.440893",
+        "last_attempt": "2026-12-15T13:10:10.801247",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-14T17:00:09.440893"
+        "next_retry_at": "2026-12-15T13:15:10.801247"
       }
     },
     "i222277877": {
@@ -1052,12 +1066,12 @@
         "source_icu_sync_date": "2026-12-13T18:56:27.919+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-14T01:34:43.976193",
-        "last_attempt": "2026-12-14T16:55:09.440893",
+        "last_attempt": "2026-12-15T13:10:10.801247",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-14T17:00:09.440893"
+        "next_retry_at": "2026-12-15T13:15:10.801247"
       }
     },
     "i222411119": {
@@ -1071,12 +1085,12 @@
         "source_icu_sync_date": "2026-12-14T03:52:58.508+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-14T16:55:09.440893",
-        "last_attempt": "2026-12-14T16:55:09.440893",
+        "last_attempt": "2026-12-15T13:10:10.801247",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-14T17:00:09.440893"
+        "next_retry_at": "2026-12-15T13:15:10.801247"
       }
     }
   }
