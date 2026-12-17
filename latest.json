@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-17T11:27:25.690499+00:00",
+        "updated_at": "2026-12-17T17:41:34.351709+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-17T11:27:32.001989+00:00",
+        "updated_at": "2026-12-17T17:41:41.298473+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-17T11:27:32.002334+00:00",
+        "updated_at": "2026-12-17T17:41:41.298895+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-17T11:27:20.847284+00:00",
+        "updated_at": "2026-12-17T17:41:23.381475+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-17T11:27:25.690270+00:00",
+        "updated_at": "2026-12-17T17:41:34.351424+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-17T11:27:32.011334+00:00",
+        "updated_at": "2026-12-17T17:41:41.308589+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-17T11:27:25.690978+00:00",
+        "updated_at": "2026-12-17T17:41:34.352235+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -145,9 +145,9 @@
         "name": "Rat racers",
         "path": "routes.json",
         "json_path": null,
-        "departure_assumed": false,
-        "departure_display": "2026-12-18 06:00 NZDT+1300",
-        "start_time_status": "provided",
+        "departure_assumed": true,
+        "departure_display": "2026-12-18 06:45 NZDT+1300 (ASSUMED)",
+        "start_time_status": "passed_not_completed",
         "has_route": false,
         "route_status": "absent",
         "climbs_present": false,
@@ -189,11 +189,36 @@
           "present": false,
           "reason": "weather_missing"
         }
+      },
+      {
+        "event_id": 162192824,
+        "name": "2.Sweet spot 2x12",
+        "path": "routes.json",
+        "json_path": null,
+        "departure_assumed": false,
+        "departure_display": "2026-12-23 06:00 NZDT+1300",
+        "start_time_status": "provided",
+        "has_route": false,
+        "route_status": "absent",
+        "climbs_present": false,
+        "climb_count": null,
+        "weather": {
+          "status": "missing",
+          "tier": null,
+          "fetched_at": null,
+          "expires_at": null,
+          "summary": null,
+          "reason": "no_route"
+        },
+        "map": {
+          "present": false,
+          "reason": "weather_missing"
+        }
       }
     ],
-    "rides_total": 2,
+    "rides_total": 3,
     "rides_omitted": 0,
-    "rides_without_route_beyond_horizon": 37,
+    "rides_without_route_beyond_horizon": 36,
     "managed_files": [
       "ftp_history.json",
       "history.json",
@@ -257,7 +282,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T11:27:31.254643",
+    "last_updated": "2026-12-17T17:41:40.457306",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -351,7 +376,7 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-17T11:27:24.195859+00:00",
+    "source_updated_at": "2026-12-17T17:41:33.128724+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
     "reason": "current_date_mismatch",
@@ -1634,7 +1659,7 @@
     "p_max": 1095,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 59.0,
-    "calculation_timestamp": "2026-12-17T11:27:29.775023",
+    "calculation_timestamp": "2026-12-17T17:41:38.192990",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
