@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-18T07:47:40.784581+00:00",
+        "updated_at": "2026-12-18T14:42:50.368615+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-18T07:47:45.640325+00:00",
+        "updated_at": "2026-12-18T14:42:56.327490+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-18T07:47:45.640653+00:00",
+        "updated_at": "2026-12-18T14:42:56.327868+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-18T07:47:35.053505+00:00",
+        "updated_at": "2026-12-18T14:42:44.204434+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-18T07:47:40.784323+00:00",
+        "updated_at": "2026-12-18T14:42:50.368334+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-18T07:47:45.649758+00:00",
+        "updated_at": "2026-12-18T14:42:56.339306+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-18T07:47:40.785052+00:00",
+        "updated_at": "2026-12-18T14:42:50.369142+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -140,31 +140,6 @@
       }
     ],
     "rides": [
-      {
-        "event_id": 162193127,
-        "name": "Rat racers",
-        "path": "routes.json",
-        "json_path": null,
-        "departure_assumed": true,
-        "departure_display": "2026-12-18 21:00 NZDT+1300 (ASSUMED)",
-        "start_time_status": "passed_not_completed",
-        "has_route": false,
-        "route_status": "absent",
-        "climbs_present": false,
-        "climb_count": null,
-        "weather": {
-          "status": "missing",
-          "tier": null,
-          "fetched_at": null,
-          "expires_at": null,
-          "summary": null,
-          "reason": "no_route"
-        },
-        "map": {
-          "present": false,
-          "reason": "weather_missing"
-        }
-      },
       {
         "event_id": 162196112,
         "name": "1hr zone 2",
@@ -216,7 +191,7 @@
         }
       }
     ],
-    "rides_total": 3,
+    "rides_total": 2,
     "rides_omitted": 0,
     "rides_without_route_beyond_horizon": 36,
     "managed_files": [
@@ -282,7 +257,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T07:47:44.670047",
+    "last_updated": "2026-12-18T14:42:55.490014",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -376,10 +351,10 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-18T07:47:39.280816+00:00",
+    "source_updated_at": "2026-12-18T14:42:49.509993+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
-    "reason": "incomplete_latest_three",
+    "reason": "current_date_mismatch",
     "confidence": "low",
     "readiness_eligible": false,
     "reference": {
@@ -421,7 +396,7 @@
           "sleep_formatted": "6h35m",
           "status": "observed",
           "reason": null,
-          "below_reference": true
+          "below_reference": null
         },
         {
           "date": "2026-12-13",
@@ -430,7 +405,7 @@
           "sleep_formatted": "7h36m",
           "status": "observed",
           "reason": null,
-          "below_reference": false
+          "below_reference": null
         },
         {
           "date": "2026-12-14",
@@ -439,7 +414,7 @@
           "sleep_formatted": "6h46m",
           "status": "observed",
           "reason": null,
-          "below_reference": true
+          "below_reference": null
         },
         {
           "date": "2026-12-15",
@@ -457,7 +432,7 @@
           "sleep_formatted": "7h16m",
           "status": "observed",
           "reason": null,
-          "below_reference": false
+          "below_reference": null
         },
         {
           "date": "2026-12-17",
@@ -478,7 +453,7 @@
           "below_reference": null
         }
       ],
-      "below_reference_nights": 2,
+      "below_reference_nights": null,
       "mean_seconds": null,
       "mean_hours": null,
       "mean_formatted": null,
@@ -1664,7 +1639,7 @@
     "p_max": 1095,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T07:47:43.273772",
+    "calculation_timestamp": "2026-12-18T14:42:53.876853",
     "data_quality": {
       "hrv_data_points": 5,
       "rhr_data_points": 5,
