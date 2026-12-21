@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-21T12:38:03.193975+00:00",
+        "updated_at": "2026-12-21T21:27:52.738175+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-21T12:38:06.688312+00:00",
+        "updated_at": "2026-12-21T21:27:58.091793+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-21T12:38:06.688757+00:00",
+        "updated_at": "2026-12-21T21:27:58.092135+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-21T12:37:58.299761+00:00",
+        "updated_at": "2026-12-21T21:27:45.560795+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-21T12:38:03.193652+00:00",
+        "updated_at": "2026-12-21T21:27:52.737967+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-21T12:38:06.703732+00:00",
+        "updated_at": "2026-12-21T21:27:58.103008+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-21T12:38:03.194536+00:00",
+        "updated_at": "2026-12-21T21:27:52.738695+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -189,11 +189,61 @@
           "present": false,
           "reason": "weather_missing"
         }
+      },
+      {
+        "event_id": 162196494,
+        "name": "Botany Bunch",
+        "path": "routes.json",
+        "json_path": null,
+        "departure_assumed": false,
+        "departure_display": "2026-12-27 06:00 NZDT+1300",
+        "start_time_status": "provided",
+        "has_route": false,
+        "route_status": "absent",
+        "climbs_present": false,
+        "climb_count": null,
+        "weather": {
+          "status": "missing",
+          "tier": null,
+          "fetched_at": null,
+          "expires_at": null,
+          "summary": null,
+          "reason": "no_route"
+        },
+        "map": {
+          "present": false,
+          "reason": "weather_missing"
+        }
+      },
+      {
+        "event_id": 162196546,
+        "name": "1hr zone 2",
+        "path": "routes.json",
+        "json_path": null,
+        "departure_assumed": false,
+        "departure_display": "2026-12-27 06:00 NZDT+1300",
+        "start_time_status": "provided",
+        "has_route": false,
+        "route_status": "absent",
+        "climbs_present": false,
+        "climb_count": null,
+        "weather": {
+          "status": "missing",
+          "tier": null,
+          "fetched_at": null,
+          "expires_at": null,
+          "summary": null,
+          "reason": "no_route"
+        },
+        "map": {
+          "present": false,
+          "reason": "weather_missing"
+        }
       }
     ],
-    "rides_total": 2,
+    "rides_total": 4,
     "rides_omitted": 0,
-    "rides_without_route_beyond_horizon": 35,
+    "rides_without_route_beyond_horizon": 33,
     "managed_files": [
       "ftp_history.json",
       "history.json",
@@ -257,7 +307,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T12:38:06.175520",
+    "last_updated": "2026-12-21T21:27:57.270109",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -351,7 +401,7 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-21T12:38:02.239014+00:00",
+    "source_updated_at": "2026-12-21T21:27:51.708853+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
     "reason": "current_date_mismatch",
@@ -1616,7 +1666,7 @@
     "p_max": 1091,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T12:38:04.667142",
+    "calculation_timestamp": "2026-12-21T21:27:56.148098",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
