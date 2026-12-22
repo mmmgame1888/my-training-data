@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:27:55.130522",
+  "generated_at": "2026-12-22T03:01:46.567864",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -642,6 +642,85 @@
           "next_refresh_at": "2026-12-22T21:27:55.130874+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i226131850",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T13:13:46",
+      "type": "Ride",
+      "name": "Auckland Road Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3440,
+          "moving_secs": 3312,
+          "start_secs": 0,
+          "end_secs": 3440,
+          "avg_power": 141,
+          "max_power": 383,
+          "avg_hr": 130,
+          "max_hr": 157,
+          "min_hr": 94,
+          "avg_cadence": 74.56949,
+          "zone": 2,
+          "w_bal_start": 20039,
+          "w_bal_end": 19604,
+          "training_load": 37.6405
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            1146,
+            138.2,
+            149.0,
+            125.2,
+            72.7,
+            94.07,
+            94.07,
+            94.07,
+            6.12
+          ],
+          [
+            1146,
+            2292,
+            142.9,
+            155.9,
+            131.1,
+            75.4,
+            95.2,
+            95.2,
+            95.2,
+            5.59
+          ],
+          [
+            2292,
+            3439,
+            143.3,
+            164.3,
+            135.9,
+            75.6,
+            100.0,
+            100.0,
+            100.0,
+            4.53
+          ]
+        ],
+        "cache": {
+          "activity_key": "98acf1603b4cd4e9e103bc9024f0412cda06c6f975912ec40b391f0a769fb384",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-22T03:01:47.064958+00:00",
+          "next_refresh_at": "2026-12-23T03:01:47.064958+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -715,6 +794,25 @@
         "last_attempt": "2026-12-20T01:41:43.474107",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i226131850": {
+      "date": "2026-12-22",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T03:01:46.567864",
+        "last_attempt": "2026-12-22T03:01:46.567864",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-22T01:14:21.488+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T03:01:46.567864",
+        "last_attempt": "2026-12-22T03:01:46.567864",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-22T03:06:46.567864"
       }
     }
   }
