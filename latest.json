@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-23T12:03:09.207858+00:00",
+        "updated_at": "2026-12-23T19:27:52.076675+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-23T12:03:15.333867+00:00",
+        "updated_at": "2026-12-23T19:27:54.976089+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-23T12:03:15.334039+00:00",
+        "updated_at": "2026-12-23T19:27:54.976501+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-23T12:03:04.207021+00:00",
+        "updated_at": "2026-12-23T19:27:45.726521+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-23T12:03:09.207644+00:00",
+        "updated_at": "2026-12-23T19:27:52.076400+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-23T12:03:15.345040+00:00",
+        "updated_at": "2026-12-23T19:27:54.988946+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-23T12:03:09.208376+00:00",
+        "updated_at": "2026-12-23T19:27:52.077244+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -145,9 +145,9 @@
         "name": "Rat racers",
         "path": "routes.json",
         "json_path": null,
-        "departure_assumed": false,
-        "departure_display": "2026-12-24 06:00 NZDT+1300",
-        "start_time_status": "provided",
+        "departure_assumed": true,
+        "departure_display": "2026-12-24 08:30 NZDT+1300 (ASSUMED)",
+        "start_time_status": "passed_not_completed",
         "has_route": false,
         "route_status": "absent",
         "climbs_present": false,
@@ -282,7 +282,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-23T12:03:14.698118",
+    "last_updated": "2026-12-23T19:27:54.686013",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -318,20 +318,20 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 32.0,
-        "delta_pct": null
+        "status": "green",
+        "value": 38.3,
+        "baseline_7d": 32.6,
+        "delta_pct": 17.5
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 58.7,
-        "delta_bpm": null
+        "status": "green",
+        "value": 57,
+        "baseline_7d": 58.4,
+        "delta_bpm": -1.4
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
+        "status": "green",
+        "hours": 7.8,
         "quality": null
       },
       "acwr": {
@@ -342,9 +342,9 @@
         "current_day_load_included": false
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 1.4
+        "status": "green",
+        "value": 1.2,
+        "value_yesterday": 1.29
       },
       "tsb": {
         "status": "green",
@@ -352,10 +352,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
+      "green": 6,
       "amber": 0,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -365,7 +365,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "sleep_context": {
@@ -376,7 +376,7 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-23T12:03:07.915328+00:00",
+    "source_updated_at": "2026-12-23T19:27:51.468084+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
     "reason": "current_date_mismatch",
@@ -401,16 +401,12 @@
     "recent": {
       "start": "2026-12-17",
       "end": "2026-12-23",
-      "observed_nights": 5,
+      "observed_nights": 6,
       "expected_nights": 7,
       "missing_dates": [],
       "invalid_dates": [
         {
           "date": "2026-12-17",
-          "reason": "missing_duration"
-        },
-        {
-          "date": "2026-12-23",
           "reason": "missing_duration"
         }
       ],
@@ -471,11 +467,11 @@
         },
         {
           "date": "2026-12-23",
-          "sleep_seconds": null,
-          "sleep_hours": null,
-          "sleep_formatted": null,
-          "status": "invalid",
-          "reason": "missing_duration",
+          "sleep_seconds": 28080,
+          "sleep_hours": 7.8,
+          "sleep_formatted": "7h48m",
+          "status": "observed",
+          "reason": null,
           "below_reference": null
         }
       ],
@@ -580,10 +576,10 @@
         }
       },
       "resting_hr": 57,
-      "hrv": null,
+      "hrv": 38.3,
       "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 7.8,
+      "sleep_formatted": "7h48m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -598,7 +594,7 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 15.6,
       "body_fat_pct": null,
       "abdomen_cm": null,
       "steps": null,
@@ -613,14 +609,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 1.4,
-    "hrv_baseline_7d": 32.0,
-    "rhr_baseline_7d": 58.7,
-    "hrv_baseline_28d": 30.3,
+    "recovery_index": 1.2,
+    "recovery_index_yesterday": 1.29,
+    "hrv_baseline_7d": 32.6,
+    "rhr_baseline_7d": 58.4,
+    "hrv_baseline_28d": 30.5,
     "rhr_baseline_28d": 58.1,
-    "latest_hrv": null,
-    "latest_rhr": null,
+    "latest_hrv": 38.3,
+    "latest_rhr": 57,
     "acwr": 0.59,
     "acwr_interpretation": "undertraining",
     "acwr_scope": "live_retrospective",
@@ -685,7 +681,7 @@
     "multi_sport_detected": false,
     "strain": 66.0,
     "stress_tolerance": 1.2,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 1.0,
     "tss_7d_total": 125.0,
     "tss_28d_total": 854.0,
     "zone_distribution_7d": {
@@ -1651,10 +1647,10 @@
     "p_max": 1089,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-23T12:03:12.946893",
+    "calculation_timestamp": "2026-12-23T19:27:53.557610",
     "data_quality": {
-      "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "hrv_data_points": 7,
+      "rhr_data_points": 7,
       "activities_7d": 2,
       "activities_28d": 10,
       "planned_workouts_7d": 3,
@@ -6645,7 +6641,7 @@
         "weight": null
       },
       "resting_hr": 57,
-      "hrv_rmssd": 43.410957,
+      "hrv_rmssd": 41.2,
       "hrv_sdnn": null,
       "sleep_hours": 7.72,
       "sleep_formatted": "7h43m",
@@ -6686,11 +6682,11 @@
       "display": {
         "weight": null
       },
-      "resting_hr": null,
-      "hrv_rmssd": null,
+      "resting_hr": 57,
+      "hrv_rmssd": 38.3,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 7.8,
+      "sleep_formatted": "7h48m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
@@ -6709,7 +6705,7 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 15.6,
       "body_fat_pct": null,
       "abdomen_cm": null,
       "steps": null,
@@ -7241,8 +7237,8 @@
     "total_training_formatted": "2h57m",
     "total_tss": 125,
     "activities_count": 2,
-    "avg_hrv": 32.0,
-    "avg_resting_hr": 58.7
+    "avg_hrv": 32.6,
+    "avg_resting_hr": 58.4
   },
   "race_calendar": {
     "next_race": null,
@@ -7319,22 +7315,22 @@
         "start": "2026-12-17",
         "end": "2026-12-23",
         "hrv": {
-          "avg": 32.0,
+          "avg": 32.59,
           "min": 21.107143,
-          "max": 43.410957,
-          "days": 6
+          "max": 41.2,
+          "days": 7
         },
         "resting_hr": {
-          "avg": 58.67,
+          "avg": 58.43,
           "min": 57.0,
           "max": 60.0,
-          "days": 6
+          "days": 7
         },
         "sleep_hours": {
-          "avg": 7.29,
+          "avg": 7.38,
           "min": 6.216666666666667,
           "max": 8.116666666666667,
-          "days": 5
+          "days": 6
         },
         "sleep_quality": {
           "avg": null,
@@ -7362,13 +7358,13 @@
       "ef_qualifying": 0,
       "hrrc_mean": null,
       "hrrc_qualifying": 0,
-      "avg_hrv": 32.0,
-      "avg_resting_hr": 58.7,
-      "avg_sleep_hours": 7.29,
+      "avg_hrv": 32.6,
+      "avg_resting_hr": 58.4,
+      "avg_sleep_hours": 7.38,
       "wellness_days": {
-        "hrv": 6,
-        "resting_hr": 6,
-        "sleep": 5
+        "hrv": 7,
+        "resting_hr": 7,
+        "sleep": 6
       },
       "ctl_end": 42.15,
       "fun_facts": {
@@ -8338,22 +8334,22 @@
     "start": "2026-11-26",
     "end": "2026-12-23",
     "hrv": {
-      "avg": 30.29,
+      "avg": 30.49,
       "min": 12.907143,
       "max": 45.043663,
-      "days": 27
+      "days": 28
     },
     "resting_hr": {
-      "avg": 58.15,
+      "avg": 58.11,
       "min": 56.0,
       "max": 60.0,
-      "days": 27
+      "days": 28
     },
     "sleep_hours": {
-      "avg": 7.06,
+      "avg": 7.09,
       "min": 5.483333333333333,
       "max": 8.316666666666666,
-      "days": 25
+      "days": 26
     },
     "sleep_quality": {
       "avg": null,
