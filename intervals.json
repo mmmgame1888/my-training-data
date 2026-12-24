@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:57:37.290452",
+  "generated_at": "2026-12-24T05:39:03.600268",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -717,8 +717,174 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-23T04:56:55.147128+00:00",
-          "next_refresh_at": "2026-12-24T04:56:55.147128+00:00"
+          "sampled_at": "2026-12-24T05:39:04.474728+00:00",
+          "next_refresh_at": "2026-12-25T05:39:04.474728+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i226996006",
+      "date": "2026-12-24",
+      "start_datetime": "2026-12-24T05:36:04",
+      "type": "Ride",
+      "name": "Rat racers",
+      "interval_summary": [
+        "1x 1m40s 247w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4265,
+          "moving_secs": 3278,
+          "start_secs": 0,
+          "end_secs": 4265,
+          "avg_power": 124,
+          "max_power": 902,
+          "avg_hr": 129,
+          "max_hr": 167,
+          "min_hr": 87,
+          "avg_cadence": 70.115105,
+          "zone": 1,
+          "w_bal_start": 20039,
+          "w_bal_end": 19792,
+          "training_load": 38.68971
+        },
+        {
+          "type": "WORK",
+          "label": "100s@247w93rpm",
+          "duration_secs": 100,
+          "moving_secs": 100,
+          "start_secs": 4265,
+          "end_secs": 4365,
+          "avg_power": 247,
+          "max_power": 324,
+          "avg_hr": 149,
+          "max_hr": 162,
+          "min_hr": 127,
+          "avg_cadence": 92.77,
+          "zone": 4,
+          "w_bal_start": 19793,
+          "w_bal_end": 18317,
+          "training_load": 2.848848
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 8756,
+          "moving_secs": 6021,
+          "start_secs": 4365,
+          "end_secs": 13121,
+          "avg_power": 140,
+          "max_power": 622,
+          "avg_hr": 145,
+          "max_hr": 172,
+          "min_hr": 93,
+          "avg_cadence": 70.568405,
+          "zone": 2,
+          "w_bal_start": 18320,
+          "w_bal_end": 19451,
+          "training_load": 82.706924
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "not_followed",
+        "plan": {
+          "event_id": "162196062",
+          "updated": "2026-11-29T19:57:08.412+00:00",
+          "name": "Rat racers",
+          "duration_s": 7121,
+          "duration_source": "moving_time"
+        },
+        "power_target_basis": {
+          "source": "activity.icu_ftp",
+          "ftp": 236
+        },
+        "steps": [
+          {
+            "duration_s": 2074,
+            "target_w": 132.16
+          },
+          {
+            "duration_s": 3000,
+            "target_w": 155.76
+          },
+          {
+            "duration_s": 300,
+            "target_w": 236.0
+          },
+          {
+            "duration_s": 720,
+            "target_w": 155.76
+          },
+          {
+            "duration_s": 30,
+            "target_w": 549.88
+          },
+          {
+            "duration_s": 997,
+            "target_w": 134.52
+          }
+        ],
+        "thirds": [
+          [
+            0,
+            4373,
+            128.2,
+            434.9,
+            130.4,
+            70.8,
+            77.59,
+            77.59,
+            77.57,
+            12.64
+          ],
+          [
+            4373,
+            8746,
+            137.3,
+            565.0,
+            141.5,
+            67.7,
+            94.12,
+            94.12,
+            94.12,
+            15.18
+          ],
+          [
+            8746,
+            13120,
+            148.6,
+            284.4,
+            153.4,
+            76.7,
+            43.76,
+            43.76,
+            43.05,
+            9.72
+          ]
+        ],
+        "efforts": [
+          [
+            4265,
+            4365,
+            247,
+            149,
+            92.77
+          ]
+        ],
+        "issues": [
+          "most_steps_disagree",
+          "efforts_from_interval_cache"
+        ],
+        "cache": {
+          "activity_key": "0900a6c9c2256a7729d127d36609d4df2da409de5cc14cb4d08575c29d8de402",
+          "event_key": "249feb8ff2d7c7a4b60c9e0b54da6daae2ddfba0c000f5451349fb70ce9bc20d",
+          "plan_key": "dd51c33b7693d1cc1e9daa07c5309f0a8b0930bf415ecb807bbd62124dece4ab",
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-24T05:39:04.474728+00:00",
+          "next_refresh_at": "2026-12-25T05:39:04.474728+00:00"
         }
       }
     }
@@ -807,12 +973,32 @@
         "source_icu_sync_date": "2026-12-22T01:14:21.488+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-12-22T03:01:46.567864",
-        "last_attempt": "2026-12-23T23:57:37.290452",
+        "last_attempt": "2026-12-24T05:39:03.600268",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-24T00:27:37.290452"
+        "next_retry_at": "2026-12-24T06:09:03.600268"
+      }
+    },
+    "i226996006": {
+      "date": "2026-12-24",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-24T05:39:03.600268",
+        "last_attempt": "2026-12-24T05:39:03.600268",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-23T20:18:24.272+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-24T05:39:03.600268",
+        "last_attempt": "2026-12-24T05:39:03.600268",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-24T05:44:03.600268"
       }
     }
   }
