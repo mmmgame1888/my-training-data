@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-25T04:53:07.088909+00:00",
+        "updated_at": "2026-12-25T11:57:20.723356+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-25T04:53:13.273525+00:00",
+        "updated_at": "2026-12-25T11:57:24.400546+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-25T04:53:13.274235+00:00",
+        "updated_at": "2026-12-25T11:57:24.400990+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-25T04:53:02.456218+00:00",
+        "updated_at": "2026-12-25T11:57:17.578374+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-25T04:53:07.048794+00:00",
+        "updated_at": "2026-12-25T11:57:20.723056+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-25T04:53:13.285235+00:00",
+        "updated_at": "2026-12-25T11:57:24.415415+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-25T04:53:07.089226+00:00",
+        "updated_at": "2026-12-25T11:57:20.724000+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -282,7 +282,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-25T04:53:12.159891",
+    "last_updated": "2026-12-25T11:57:23.832118",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -376,10 +376,10 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-25T04:53:05.603125+00:00",
+    "source_updated_at": "2026-12-25T11:57:20.165544+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
-    "reason": "incomplete_reference",
+    "reason": "current_date_mismatch",
     "confidence": "low",
     "readiness_eligible": false,
     "reference": {
@@ -501,7 +501,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-11-27",
-    "age_days": 27,
+    "age_days": 28,
     "total_months": 32,
     "history_confidence": "high"
   },
@@ -587,7 +587,7 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 95.0,
+      "spO2": 93.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
@@ -1647,7 +1647,7 @@
     "p_max": 1087,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 59.0,
-    "calculation_timestamp": "2026-12-25T04:53:11.111383",
+    "calculation_timestamp": "2026-12-25T11:57:22.865960",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -1919,11 +1919,6 @@
         "1200": 188,
         "3600": 159
       },
-      "decoupling_cache": {
-        "version": 1,
-        "activity_key": "9846422c958b3aa591f6416b369a438a826d1a3880960af6b57cb536ca460c5e",
-        "status": "ok"
-      },
       "decoupling_detail": {
         "method": "intervals_power_vs_hr_v1",
         "window": {
@@ -1980,6 +1975,11 @@
         "bucket_decoupling": 3.002558,
         "power_trend": "steady",
         "comparability": "steady_power"
+      },
+      "decoupling_cache": {
+        "version": 1,
+        "activity_key": "9846422c958b3aa591f6416b369a438a826d1a3880960af6b57cb536ca460c5e",
+        "status": "ok"
       },
       "interval_data": {
         "version": 1,
@@ -7415,7 +7415,7 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 95.0,
+      "spO2": 93.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
