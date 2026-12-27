@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:26:20.272932",
+  "generated_at": "2026-12-27T01:12:11.976763",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -1875,6 +1875,295 @@
           "next_refresh_at": "2026-12-27T04:46:56.472074+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i228229285",
+      "date": "2026-12-27",
+      "start_datetime": "2026-12-27T08:18:31",
+      "type": "Ride",
+      "name": "Botany Bunch",
+      "interval_summary": [
+        "1x 24s 358w",
+        "1x 65s 323w",
+        "1x 50s 248w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2661,
+          "moving_secs": 2156,
+          "start_secs": 0,
+          "end_secs": 2661,
+          "avg_power": 121,
+          "max_power": 494,
+          "avg_hr": 120,
+          "max_hr": 142,
+          "min_hr": 80,
+          "avg_cadence": 74.87946,
+          "zone": 1,
+          "w_bal_start": 20039,
+          "w_bal_end": 19446,
+          "training_load": 21.38759
+        },
+        {
+          "type": "WORK",
+          "label": "24s@358w98rpm",
+          "duration_secs": 24,
+          "moving_secs": 24,
+          "start_secs": 2661,
+          "end_secs": 2685,
+          "avg_power": 358,
+          "max_power": 416,
+          "avg_hr": 143,
+          "max_hr": 152,
+          "min_hr": 132,
+          "avg_cadence": 98.291664,
+          "zone": 7,
+          "w_bal_start": 19318,
+          "w_bal_end": 16480,
+          "training_load": 0.846931
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 102,
+          "moving_secs": 102,
+          "start_secs": 2685,
+          "end_secs": 2787,
+          "avg_power": 198,
+          "max_power": 361,
+          "avg_hr": 150,
+          "max_hr": 157,
+          "min_hr": 143,
+          "avg_cadence": 86.40196,
+          "zone": 3,
+          "w_bal_start": 16426,
+          "w_bal_end": 15393,
+          "training_load": 3.1540775
+        },
+        {
+          "type": "WORK",
+          "label": "65s@323w99rpm",
+          "duration_secs": 65,
+          "moving_secs": 65,
+          "start_secs": 2787,
+          "end_secs": 2852,
+          "avg_power": 323,
+          "max_power": 496,
+          "avg_hr": 161,
+          "max_hr": 167,
+          "min_hr": 149,
+          "avg_cadence": 99.49231,
+          "zone": 6,
+          "w_bal_start": 15252,
+          "w_bal_end": 9601,
+          "training_load": 2.8403397
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3012,
+          "moving_secs": 2279,
+          "start_secs": 2852,
+          "end_secs": 5864,
+          "avg_power": 152,
+          "max_power": 509,
+          "avg_hr": 133,
+          "max_hr": 168,
+          "min_hr": 81,
+          "avg_cadence": 73.77705,
+          "zone": 2,
+          "w_bal_start": 9489,
+          "w_bal_end": 13919,
+          "training_load": 38.430973
+        },
+        {
+          "type": "WORK",
+          "label": "50s@248w96rpm",
+          "duration_secs": 50,
+          "moving_secs": 50,
+          "start_secs": 5864,
+          "end_secs": 5914,
+          "avg_power": 248,
+          "max_power": 296,
+          "avg_hr": 149,
+          "max_hr": 154,
+          "min_hr": 146,
+          "avg_cadence": 96.26,
+          "zone": 5,
+          "w_bal_start": 13919,
+          "w_bal_end": 13180,
+          "training_load": 1.3771436
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4254,
+          "moving_secs": 2441,
+          "start_secs": 5914,
+          "end_secs": 10168,
+          "avg_power": 143,
+          "max_power": 421,
+          "avg_hr": 131,
+          "max_hr": 157,
+          "min_hr": 84,
+          "avg_cadence": 72.354164,
+          "zone": 2,
+          "w_bal_start": 13182,
+          "w_bal_end": 19809,
+          "training_load": 33.883144
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "not_followed",
+        "plan": {
+          "event_id": "162196494",
+          "updated": "2026-11-29T19:57:50.528+00:00",
+          "name": "Botany Bunch",
+          "duration_s": 6970,
+          "duration_source": "moving_time"
+        },
+        "power_target_basis": {
+          "source": "activity.icu_ftp",
+          "ftp": 236
+        },
+        "steps": [
+          {
+            "duration_s": 2638,
+            "target_w": 132.16
+          },
+          {
+            "duration_s": 103,
+            "target_w": 221.84
+          },
+          {
+            "duration_s": 727,
+            "target_w": 125.08
+          },
+          {
+            "duration_s": 85,
+            "target_w": 214.76
+          },
+          {
+            "duration_s": 1449,
+            "target_w": 165.2
+          },
+          {
+            "duration_s": 16,
+            "target_w": 457.84
+          },
+          {
+            "duration_s": 23,
+            "target_w": 207.68
+          },
+          {
+            "duration_s": 11,
+            "target_w": 401.2
+          },
+          {
+            "duration_s": 426,
+            "target_w": 155.76
+          },
+          {
+            "duration_s": 8,
+            "target_w": 410.64
+          },
+          {
+            "duration_s": 370,
+            "target_w": 155.76
+          },
+          {
+            "duration_s": 10,
+            "target_w": 403.56
+          },
+          {
+            "duration_s": 91,
+            "target_w": 181.72
+          },
+          {
+            "duration_s": 55,
+            "target_w": 287.92
+          },
+          {
+            "duration_s": 958,
+            "target_w": 136.88
+          }
+        ],
+        "offset_s": 8,
+        "thirds": [
+          [
+            0,
+            3389,
+            127.5,
+            365.5,
+            123.5,
+            73.9,
+            84.6,
+            84.6,
+            82.74,
+            14.02
+          ],
+          [
+            3389,
+            6778,
+            160.5,
+            428.3,
+            135.5,
+            74.4,
+            78.75,
+            78.75,
+            78.75,
+            10.19
+          ],
+          [
+            6778,
+            10167,
+            144.5,
+            230.9,
+            130.0,
+            74.8,
+            47.15,
+            47.15,
+            47.12,
+            8.39
+          ]
+        ],
+        "efforts": [
+          [
+            2661,
+            2685,
+            358,
+            143,
+            98.291664
+          ],
+          [
+            2787,
+            2852,
+            323,
+            161,
+            99.49231
+          ],
+          [
+            5864,
+            5914,
+            248,
+            149,
+            96.26
+          ]
+        ],
+        "issues": [
+          "most_steps_disagree",
+          "efforts_from_interval_cache"
+        ],
+        "cache": {
+          "activity_key": "d246997884eb7eb7185ba4bbab8d974fcaa35e6edbba493005e3c1c82b00f513",
+          "event_key": "52814f97de2cf3a99f6df1d006ebdf33b83e79b1fc2956be961d41afb6f248e3",
+          "plan_key": "8e9c764c9be6354cf7841bc456c0c46b2d264e721532acf83c45958377d05d44",
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-27T01:12:13.986311+00:00",
+          "next_refresh_at": "2026-12-28T01:12:13.986311+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -1980,12 +2269,11 @@
         "source_icu_sync_date": "2026-12-23T20:18:24.272+00:00"
       },
       "streams": {
-        "attempts": 12,
+        "attempts": 13,
         "first_seen": "2026-12-24T05:39:03.600268",
-        "last_attempt": "2026-12-26T21:26:20.272932",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-26T21:56:20.272932"
+        "last_attempt": "2026-12-27T01:12:11.976763",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i227425463": {
@@ -1999,12 +2287,12 @@
         "source_icu_sync_date": "2026-12-24T18:47:11.514+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-12-25T04:53:08.698387",
-        "last_attempt": "2026-12-26T21:26:20.272932",
+        "last_attempt": "2026-12-27T01:12:11.976763",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-26T21:56:20.272932"
+        "next_retry_at": "2026-12-27T01:42:11.976763"
       }
     },
     "i227828432": {
@@ -2018,12 +2306,32 @@
         "source_icu_sync_date": "2026-12-26T00:17:39.919+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-26T04:46:54.623438",
-        "last_attempt": "2026-12-26T21:26:20.272932",
+        "last_attempt": "2026-12-27T01:12:11.976763",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-26T21:31:20.272932"
+        "next_retry_at": "2026-12-27T01:17:11.976763"
+      }
+    },
+    "i228229285": {
+      "date": "2026-12-27",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-27T01:12:11.976763",
+        "last_attempt": "2026-12-27T01:12:11.976763",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-26T23:45:55.464+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-27T01:12:11.976763",
+        "last_attempt": "2026-12-27T01:12:11.976763",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-27T01:17:11.976763"
       }
     }
   }
