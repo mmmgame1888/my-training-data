@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-28T07:45:36.067200+00:00",
+        "updated_at": "2026-12-28T18:37:47.960074+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2026-12-28T07:45:39.770544+00:00",
+        "updated_at": "2026-12-28T18:37:54.322061+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-28T07:45:39.772151+00:00",
+        "updated_at": "2026-12-28T18:37:54.323059+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-28T07:45:31.112137+00:00",
+        "updated_at": "2026-12-28T18:37:40.806979+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-28T07:45:36.066917+00:00",
+        "updated_at": "2026-12-28T18:37:47.959856+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2026-12-28T07:45:39.786151+00:00",
+        "updated_at": "2026-12-28T18:37:54.332059+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2026-12-28T07:45:36.067837+00:00",
+        "updated_at": "2026-12-28T18:37:47.960567+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -189,11 +189,36 @@
           "present": false,
           "reason": "weather_missing"
         }
+      },
+      {
+        "event_id": 162197312,
+        "name": "1hr zone 2",
+        "path": "routes.json",
+        "json_path": null,
+        "departure_assumed": false,
+        "departure_display": "2027-01-03 06:00 NZDT+1300",
+        "start_time_status": "provided",
+        "has_route": false,
+        "route_status": "absent",
+        "climbs_present": false,
+        "climb_count": null,
+        "weather": {
+          "status": "missing",
+          "tier": null,
+          "fetched_at": null,
+          "expires_at": null,
+          "summary": null,
+          "reason": "no_route"
+        },
+        "map": {
+          "present": false,
+          "reason": "weather_missing"
+        }
       }
     ],
-    "rides_total": 2,
+    "rides_total": 3,
     "rides_omitted": 0,
-    "rides_without_route_beyond_horizon": 31,
+    "rides_without_route_beyond_horizon": 30,
     "managed_files": [
       "ftp_history.json",
       "history.json",
@@ -257,7 +282,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-28T07:45:39.143923",
+    "last_updated": "2026-12-28T18:37:53.490273",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -373,10 +398,10 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2026-12-28T07:45:35.551714+00:00",
+    "source_updated_at": "2026-12-28T18:37:46.270839+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
-    "reason": "incomplete_reference",
+    "reason": "current_date_mismatch",
     "confidence": "low",
     "readiness_eligible": false,
     "reference": {
@@ -1650,7 +1675,7 @@
     "p_max": 1087,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-28T07:45:38.335007",
+    "calculation_timestamp": "2026-12-28T18:37:52.198134",
     "data_quality": {
       "hrv_data_points": 5,
       "rhr_data_points": 5,
