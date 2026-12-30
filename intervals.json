@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:31:52.858379",
+  "generated_at": "2026-12-30T00:08:10.866354",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -216,8 +216,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-28T18:37:51.350036+00:00",
-          "next_refresh_at": "2026-12-29T18:37:51.350036+00:00"
+          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
+          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
         }
       }
     },
@@ -632,8 +632,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-28T18:37:51.350036+00:00",
-          "next_refresh_at": "2026-12-29T18:37:51.350036+00:00"
+          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
+          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
         }
       }
     },
@@ -1449,8 +1449,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-28T18:37:51.350036+00:00",
-          "next_refresh_at": "2026-12-29T18:37:51.350036+00:00"
+          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
+          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
         }
       }
     },
@@ -1742,6 +1742,120 @@
           "next_refresh_at": "2026-12-30T10:28:50.415213+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i229600642",
+      "date": "2026-12-30",
+      "start_datetime": "2026-12-30T07:12:48",
+      "type": "GravelRide",
+      "name": "1hr zone 2",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4812,
+          "moving_secs": 4376,
+          "start_secs": 0,
+          "end_secs": 4812,
+          "avg_power": 145,
+          "max_power": 364,
+          "avg_cadence": 82.06596,
+          "zone": 2,
+          "w_bal_start": 20039,
+          "w_bal_end": 19732,
+          "training_load": 49.083416
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "not_followed",
+        "plan": {
+          "event_id": "162197257",
+          "updated": "2026-11-29T19:59:37.566+00:00",
+          "name": "1hr zone 2",
+          "duration_s": 3960,
+          "duration_source": "moving_time"
+        },
+        "power_target_basis": {
+          "source": "activity.icu_ftp",
+          "ftp": 236,
+          "plan_ftp": 226
+        },
+        "steps": [
+          {
+            "duration_s": 60,
+            "target_w": 118.0
+          },
+          {
+            "duration_s": 60,
+            "target_w": 129.8
+          },
+          {
+            "duration_s": 60,
+            "target_w": 141.6
+          },
+          {
+            "duration_s": 3600,
+            "target_w": 167.56
+          },
+          {
+            "duration_s": 180,
+            "target_w": 129.8
+          }
+        ],
+        "offset_s": 8,
+        "thirds": [
+          [
+            0,
+            1603,
+            146.7,
+            231.0,
+            null,
+            83.1,
+            98.25,
+            0.0,
+            98.25,
+            3.94
+          ],
+          [
+            1603,
+            3207,
+            144.2,
+            179.7,
+            null,
+            84.2,
+            77.68,
+            0.0,
+            77.68,
+            2.09
+          ],
+          [
+            3207,
+            4811,
+            144.0,
+            224.6,
+            null,
+            79.3,
+            97.19,
+            0.0,
+            97.19,
+            4.55
+          ]
+        ],
+        "issues": [
+          "most_steps_disagree"
+        ],
+        "cache": {
+          "activity_key": "bbff766531c998d35dcc79af6bde994b331c3953bcfd130a237b9e0a9ceb6bf0",
+          "event_key": "98d04d9b95049028976414e68857024391fe24308378d7ae31d35d31a5bc0d35",
+          "plan_key": "0a93b2cc8a48c0a80f7a183f5f950b60d0aac7240e06d936747e1bae616a7a94",
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
+          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -1848,12 +1962,32 @@
         "source_icu_sync_date": "2026-12-26T23:45:55.464+00:00"
       },
       "streams": {
-        "attempts": 10,
+        "attempts": 11,
         "first_seen": "2026-12-27T01:12:11.976763",
-        "last_attempt": "2026-12-29T18:31:52.858379",
+        "last_attempt": "2026-12-30T00:08:10.866354",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-29T19:01:52.858379"
+        "next_retry_at": "2026-12-30T00:38:10.866354"
+      }
+    },
+    "i229600642": {
+      "date": "2026-12-30",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-30T00:08:10.866354",
+        "last_attempt": "2026-12-30T00:08:10.866354",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-29T19:35:00.896+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-30T00:08:10.866354",
+        "last_attempt": "2026-12-30T00:08:10.866354",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-30T00:13:10.866354"
       }
     }
   }
