@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:38:59.374822",
+  "generated_at": "2026-12-30T15:48:05.079066",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -1738,8 +1738,8 @@
           "event_key": "52814f97de2cf3a99f6df1d006ebdf33b83e79b1fc2956be961d41afb6f248e3",
           "plan_key": "8e9c764c9be6354cf7841bc456c0c46b2d264e721532acf83c45958377d05d44",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-29T10:28:50.415213+00:00",
-          "next_refresh_at": "2026-12-30T10:28:50.415213+00:00"
+          "sampled_at": "2026-12-30T15:48:05.486883+00:00",
+          "next_refresh_at": "2026-12-31T15:48:05.486883+00:00"
         }
       }
     },
@@ -1962,12 +1962,11 @@
         "source_icu_sync_date": "2026-12-26T23:45:55.464+00:00"
       },
       "streams": {
-        "attempts": 12,
+        "attempts": 13,
         "first_seen": "2026-12-27T01:12:11.976763",
-        "last_attempt": "2026-12-30T07:38:59.374822",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-30T08:08:59.374822"
+        "last_attempt": "2026-12-30T15:48:05.079066",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i229600642": {
@@ -1982,12 +1981,12 @@
         "source_icu_sync_date": "2026-12-29T19:35:00.896+00:00"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-30T00:08:10.866354",
-        "last_attempt": "2026-12-30T07:38:59.374822",
+        "last_attempt": "2026-12-30T15:48:05.079066",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-30T07:43:59.374822"
+        "next_retry_at": "2026-12-30T15:53:05.079066"
       }
     }
   }
