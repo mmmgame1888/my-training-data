@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:49:18.432559",
+  "generated_at": "2026-12-31T02:11:25.992854",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.163",
@@ -216,8 +216,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
-          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
+          "sampled_at": "2026-12-31T02:11:26.718010+00:00",
+          "next_refresh_at": "2027-01-01T02:11:26.718010+00:00"
         }
       }
     },
@@ -632,8 +632,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
-          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
+          "sampled_at": "2026-12-31T02:11:26.718010+00:00",
+          "next_refresh_at": "2027-01-01T02:11:26.718010+00:00"
         }
       }
     },
@@ -1449,8 +1449,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
-          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
+          "sampled_at": "2026-12-31T02:11:26.718010+00:00",
+          "next_refresh_at": "2027-01-01T02:11:26.718010+00:00"
         }
       }
     },
@@ -1852,8 +1852,84 @@
           "event_key": "98d04d9b95049028976414e68857024391fe24308378d7ae31d35d31a5bc0d35",
           "plan_key": "0a93b2cc8a48c0a80f7a183f5f950b60d0aac7240e06d936747e1bae616a7a94",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-30T00:08:12.060185+00:00",
-          "next_refresh_at": "2026-12-31T00:08:12.060185+00:00"
+          "sampled_at": "2026-12-31T02:11:26.718010+00:00",
+          "next_refresh_at": "2027-01-01T02:11:26.718010+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i230135698",
+      "date": "2026-12-31",
+      "start_datetime": "2026-12-31T08:53:46",
+      "type": "GravelRide",
+      "name": "Tauranga Gravel/Unpaved Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2167,
+          "moving_secs": 2159,
+          "start_secs": 0,
+          "end_secs": 2167,
+          "avg_power": 138,
+          "max_power": 396,
+          "avg_cadence": 75.95093,
+          "zone": 2,
+          "w_bal_start": 20039,
+          "w_bal_end": 19746,
+          "training_load": 22.952599
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            722,
+            149.7,
+            108.1,
+            null,
+            79.6,
+            100.0,
+            0.0,
+            100.0,
+            3.32
+          ],
+          [
+            722,
+            1444,
+            136.7,
+            98.7,
+            null,
+            75.8,
+            100.0,
+            0.0,
+            100.0,
+            6.93
+          ],
+          [
+            1444,
+            2166,
+            128.4,
+            91.8,
+            null,
+            72.6,
+            99.03,
+            0.0,
+            99.03,
+            10.07
+          ]
+        ],
+        "cache": {
+          "activity_key": "ff38abb62debb77ef93dd24f9ccf3070d56096c5e01e3260df8dea03148ccf7e",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-31T02:11:26.718010+00:00",
+          "next_refresh_at": "2027-01-01T02:11:26.718010+00:00"
         }
       }
     }
@@ -1981,12 +2057,31 @@
         "source_icu_sync_date": "2026-12-29T19:35:00.896+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-30T00:08:10.866354",
-        "last_attempt": "2026-12-30T21:49:18.432559",
+        "last_attempt": "2026-12-31T02:11:25.992854",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-30T21:54:18.432559"
+        "next_retry_at": "2026-12-31T02:16:25.992854"
+      }
+    },
+    "i230135698": {
+      "date": "2026-12-31",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-31T02:11:25.992854",
+        "last_attempt": "2026-12-31T02:11:25.992854",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-30T20:30:28.983+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-31T02:11:25.992854",
+        "last_attempt": "2026-12-31T02:11:25.992854",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-31T02:16:25.992854"
       }
     }
   }
