@@ -82,49 +82,49 @@
         "path": "latest.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2027-01-01T06:32:10.844041+00:00",
+        "updated_at": "2027-01-01T15:37:15.243397+00:00",
         "holds": "Current training data and companion overview"
       },
       {
         "path": "routes.json",
         "json_path": "$.events",
         "present": true,
-        "updated_at": "2027-01-01T06:32:16.728815+00:00",
+        "updated_at": "2027-01-01T15:37:20.490150+00:00",
         "holds": "Planned route validity, terrain, weather and compact snapshots"
       },
       {
         "path": "intervals.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2027-01-01T06:32:16.729204+00:00",
+        "updated_at": "2027-01-01T15:37:20.490454+00:00",
         "holds": "Completed session interval, structure and DFA detail"
       },
       {
         "path": "history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2027-01-01T06:32:07.856348+00:00",
+        "updated_at": "2027-01-01T15:37:11.459223+00:00",
         "holds": "Longitudinal training history"
       },
       {
         "path": "ftp_history.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2027-01-01T06:32:10.843796+00:00",
+        "updated_at": "2027-01-01T15:37:15.242932+00:00",
         "holds": "FTP progression"
       },
       {
         "path": "saved_workouts.json",
         "json_path": "$",
         "present": true,
-        "updated_at": "2027-01-01T06:32:16.741035+00:00",
+        "updated_at": "2027-01-01T15:37:20.499968+00:00",
         "holds": "Read-only saved workout inventory"
       },
       {
         "path": "route_eta_history.json",
         "json_path": "$.activities",
         "present": true,
-        "updated_at": "2027-01-01T06:32:10.844167+00:00",
+        "updated_at": "2027-01-01T15:37:15.243929+00:00",
         "holds": "Rolling 180-day outdoor ETA calibration record"
       }
     ],
@@ -140,31 +140,6 @@
       }
     ],
     "rides": [
-      {
-        "event_id": 162197271,
-        "name": "1hr zone 2",
-        "path": "routes.json",
-        "json_path": null,
-        "departure_assumed": false,
-        "departure_display": "2027-01-01 06:00 NZDT+1300",
-        "start_time_status": "provided",
-        "has_route": false,
-        "route_status": "absent",
-        "climbs_present": false,
-        "climb_count": null,
-        "weather": {
-          "status": "unavailable",
-          "tier": null,
-          "fetched_at": null,
-          "expires_at": null,
-          "summary": null,
-          "reason": "completed"
-        },
-        "map": {
-          "present": false,
-          "reason": "weather_unavailable"
-        }
-      },
       {
         "event_id": 162197312,
         "name": "1hr zone 2",
@@ -241,7 +216,7 @@
         }
       }
     ],
-    "rides_total": 4,
+    "rides_total": 3,
     "rides_omitted": 0,
     "rides_without_route_beyond_horizon": 28,
     "managed_files": [
@@ -307,7 +282,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-01T06:32:15.383600",
+    "last_updated": "2027-01-01T15:37:19.238789",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.163"
@@ -409,10 +384,10 @@
       "value": "Pacific/Auckland",
       "source": "athlete_timezone"
     },
-    "source_updated_at": "2027-01-01T06:32:10.278947+00:00",
+    "source_updated_at": "2027-01-01T15:37:14.528679+00:00",
     "source": "Intervals.icu wellness.sleepSecs",
     "status": "not_assessed",
-    "reason": "incomplete_reference",
+    "reason": "current_date_mismatch",
     "confidence": "low",
     "readiness_eligible": false,
     "reference": {
@@ -641,7 +616,7 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 99.0,
+      "spO2": 93.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
@@ -1702,7 +1677,7 @@
     "p_max": 1087,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-01T06:32:14.323778",
+    "calculation_timestamp": "2027-01-01T15:37:17.963655",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
@@ -7749,7 +7724,7 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 99.0,
+      "spO2": 93.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
